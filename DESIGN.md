@@ -183,7 +183,7 @@ The palette is bright and warm, with high-contrast ink and a vivid yellow-green 
 - **Near-black Ink** (ink): text, primary actions, active phone project underline and focus outlines.
 - **Muted Ink** (muted): supporting role, capability descriptions, archive status and secondary information.
 - **Hairline** (line): header, project-navigation and footer boundaries and gallery-control borders.
-- **Soft Surface** (surface): Belofer's stage, portrait background, locale hover and image fallback.
+- **Soft Surface** (surface): secondary image frames, portrait background, locale hover and image fallback.
 - **Field Boundary** (field-line): visible field strokes against lime.
 
 ### Feedback and image context
@@ -218,7 +218,7 @@ The small-type exceptions are contextual, not a general body scale: from 1024px 
 
 Start with native phone flow and enhance at 768px, 1024px, 1100px and 1201px. Shared containers cap at 1600px. Phone gutters are 20px with safe-area protection; tablet and desktop gutter formulas are in the frontmatter. The header is 64px on phones/tablets and 76px from 1024px. Anchor clearance is 82px, then 100px at 1024px.
 
-The homepage's current composition is one continuous opening: the text-only hero leads directly into the first SpoolIQ image, which belongs to the project stage and appears once. The next stages are Loprim3D and Belofer. Three capabilities, a short illustrated About and the full contact form follow. These are surface-specific decisions, not a template imposed on other pages. All nine source project records and their authentic assets remain internal; the homepage has no historical collection or process section.
+The homepage's current composition is one continuous opening: the text-only hero leads directly into the first SpoolIQ image, which belongs to the project stage and appears once. Loprim3D is the second and final immersive stage. The recovered V2.4 secondary collection follows the gallery footer: Belofer and Tecniwall, Gestão de Stocks and PhotoCelos, then three personal experiments in a collapsed native disclosure. All nine verified projects appear once. Three capabilities, a short illustrated About and the full contact form follow; there is no process section.
 
 The phone hero has 24px/26px block padding and an 18px grid gap; its text/action group has a 14px gap. At 768px it becomes two columns (1.2fr/1fr), with 32px gap and 36px block padding. At 1100px the title takes the flexible column beside a 320px copy column, with a 60px gap and 32px/40px block padding.
 
@@ -230,9 +230,8 @@ Project navigation is a horizontal 52px-high sticky row below the phone header, 
 | --- | --- | --- | --- |
 | SpoolIQ | Full-width art mat; image frame 1.23:1; raster width 110%, left -5%, top -24px | Frame 1.6:1, maximum height 540px; raster width 90%, left 5%, top -56px | Normal-flow frame height 580px; raster width 900px, centered, top -70px |
 | Loprim3D | Warm stage; 24px top and gutter side inset; rounded 1.6:1 frame; cover fit | 32px top and 8% side inset | 36px vertical and 7% side inset; frame capped at 1100px |
-| Belofer | Soft-surface stage; 32px top and gutter side inset; rounded 960:492 frame; contain fit | 32px top and 8% side inset | 36px vertical and 7% side inset; frame capped at its 960px source width |
 
-In pinned mode, the entire gallery is min(780px, 100svh - 104px) high. Each project uses a flexible image region and a content row of at least 146px. Loprim3D and Belofer use contain fit inside the available image height, retaining complete screenshots. Phone project information has 22px/gutter/36px padding and a 14px gap; at 768px it becomes a horizontal copy/action layout with 26px/38px block padding, then 28px 36px 36px on large screens.
+In pinned mode, the entire gallery is min(780px, 100svh - 104px) high. Each project uses a flexible image region and a content row of at least 146px. Loprim3D uses contain fit inside the available image height, retaining complete screenshots. Phone project information has 22px/gutter/36px padding and a 14px gap; at 768px it becomes a horizontal copy/action layout with 26px/38px block padding, then 28px 36px 36px on large screens.
 
 Capabilities are open text on paper: 48px block spacing and 24px item gaps on phones, two columns and 64px spacing from 768px, then 72px spacing, 100px column gap and 28px item gaps from 1100px. About uses a 90px portrait on phones, 120px at 768px and 144px at 1100px; heading/portrait precede the short biography and social links. Its bottom spacing grows from 56px to 64px and 72px.
 
@@ -246,9 +245,9 @@ The current interface adds no CSS box shadows or drop shadows. Tonal image mats,
 
 ## Shapes
 
-Use the surface radius for Loprim3D and Belofer image frames, the portrait and the compact locale popover. Controls, inputs and active desktop project links use the control radius. The phone SpoolIQ mat is edge-to-edge and square. The highlighted headline is rectangular; the header contact and gallery arrow controls are circular. Hairlines are one pixel except the phone active-project underline.
+Use the surface radius for Loprim3D and secondary image frames, the portrait and the compact locale popover. Controls, inputs and active desktop project links use the control radius. The phone SpoolIQ mat is edge-to-edge and square. The highlighted headline is rectangular; the header contact and gallery arrow controls are circular. Hairlines are one pixel except the phone active-project underline.
 
-Image containers clip their contents. Project-specific framing is intentional: the phone SpoolIQ crop leads with the authentic dashboard, Loprim3D has a rounded storefront frame and Belofer retains its source aspect ratio. Preserve these distinctions instead of enclosing all three in identical cards.
+Image containers clip their contents. Project-specific framing is intentional: the phone SpoolIQ crop leads with the authentic dashboard, Loprim3D has a rounded storefront frame and secondary websites retain their source aspect ratio at a smaller scale. Preserve the distinction between flagship stages and compact historical collections.
 
 ## Components
 
@@ -268,11 +267,11 @@ Below 1024px the header contains the brand, compact locale chooser, contact acti
 
 Each semantic article contains one authentic image, one title, one short description and one destination. SpoolIQ and Loprim3D link to their live products. Belofer carries one quiet translated archive label and links to its preserved screenshot, without an invented live destination. Dates, stacks and detailed history stay in source records.
 
-The desktop enhancement loads GSAP only when the viewport is at least 1100px wide and 680px high and reduced motion is not requested. One short sequence pins at 88px from the top for min(1200px, round(viewport height × 1.2)) of scrolling, with 0.3-second scrub. It preserves native page scrolling and remains reversible. The outgoing panel fades and shifts -24px over 0.3 timeline seconds; the incoming panel reaches opacity 1/y 0 over 0.4. Loprim3D opens a 12% horizontal inset mask while scaling 1.035 to 1; Belofer opens an 8% vertical inset mask while scaling 0.96 to 1. Each image reveal lasts 0.45 timeline seconds with 14px rounded clipping, separated by reading pauses.
+The desktop enhancement loads GSAP only when the viewport is at least 1100px wide and 680px high and reduced motion is not requested. One short sequence pins at 88px from the top for min(600px, round(viewport height × 0.6)) × (featured count − 1) of scrolling, with 0.3-second scrub. It preserves native page scrolling and remains reversible. The outgoing panel fades and shifts -24px over 0.3 timeline seconds; the incoming panel reaches opacity 1/y 0 over 0.4. Loprim3D opens a 12% horizontal inset mask while scaling 1.035 to 1. Active indices are bounded by the featured count. Each image reveal lasts 0.45 timeline seconds with 14px rounded clipping, separated by reading pauses.
 
 The active link, visible image and text stay synchronized in both scroll directions. Project anchors and previous/next buttons update the hash; hash changes, browser history and initial deep links restore the matching stage. Arrow controls are 48px circles, with unavailable directions at 0.35 opacity. Inactive animated panels are inert. Tab navigation and visible keyboard focus switch to normal flow; focus already inside a panel prevents the enhancement from hiding it during load. A list/animation control is available on large screens and hidden under reduced motion.
 
-Phones, short viewports, reduced motion, explicit list mode and unavailable JavaScript retain all three articles in native flow. Mobile has no GSAP download, pinning or image-reveal animation. Resize and teardown restore panel interactivity and remove the pinned layout.
+Phones, short viewports, reduced motion, explicit list mode and unavailable JavaScript retain both flagship articles in native flow, followed by the secondary collection. Mobile has no GSAP download, pinning or image-reveal animation. Resize and teardown restore panel interactivity and remove the pinned layout.
 
 ### Capabilities and About
 
@@ -303,3 +302,11 @@ Focus changes field boundaries to ink; written error messages and invalid border
 - **Don't** turn open supporting content into a generic grid of boxed icon cards.
 - **Don't** add CSS rotation or shadows to recreate the retired two-product worktable.
 - **Don't** make motion necessary to read projects, navigate or contact Ricardo.
+
+## V2.5.1 secondary collections
+
+The original V2.4 collection markup and CSS were recovered from Git objects and matched to the pre-V2.5 backup and screenshots; see [docs/V2.5.1.md](docs/V2.5.1.md). SecondaryProjects reuses its project-link/status helpers, commercial and archived grids, and native details/summary disclosure. It sits outside the GSAP stage but inside the work section.
+
+Commercial screenshots use two equal columns from 768px and one column on phones, with the original 960:492 framing. Archived applications use 112 × 70px thumbnails on phones, title/status alongside and description/action below; from 1024px each compact horizontal entry has media capped at 240 × 150px and copy beside it. Personal experiments stay collapsed by default, with native keyboard operation, visible focus, and translated open/close labels on larger screens.
+
+Primary copy remains 16px; secondary links and status are 14px with existing 44px link targets. Recovered secondary titles retain their contextual 19–23px sizes, below the flagship scale. The collection uses existing paper, surface, line, muted and radius tokens. Commercial gaps are 32px on mobile and 28px on desktop; archived gaps are 28px. Section padding is 24px/48px on phones and 40px/72px from 1024px. No technology badges, numbering, large archive stages or new animations.

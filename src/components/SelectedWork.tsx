@@ -3,6 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 import { featuredProjects } from "@/data/projects";
 import { ProjectImage } from "./ProjectImage";
 import { WorkGallery } from "./WorkGallery";
+import { SecondaryProjects } from "./SecondaryProjects";
 
 export async function SelectedWork() {
   const t = await getTranslations("work");
@@ -67,6 +68,7 @@ export async function SelectedWork() {
           </article>
         ))}
       </WorkGallery>
+      <SecondaryProjects />
     </section>
   );
 }

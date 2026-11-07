@@ -64,7 +64,6 @@ export const projects: Project[] = [
   {
     id: "belofer",
     name: "Belofer",
-    featuredOrder: 3,
     group: "commercial",
     status: "archived",
     image: "/portfolio/web/belofer.webp",

@@ -42,22 +42,25 @@ export function DesktopGalleryMotion({
               panel.style.pointerEvents = i === index ? "auto" : "none";
             });
           };
+          const syncActive = (time: number) =>
+            setActive(Math.min(count - 1, Math.floor(time + 0.18)));
           setActive(0);
           const timeline = gsap.timeline({
             defaults: { ease: "none" },
             scrollTrigger: {
               trigger: element,
               start: "top 88px",
-              end: () => "+=" + Math.min(1200, Math.round(innerHeight * 1.2)),
+              end: () =>
+                "+=" +
+                Math.min(600, Math.round(innerHeight * 0.6)) * (count - 1),
               pin: true,
               scrub: 0.3,
               invalidateOnRefresh: true,
               anticipatePin: 1,
+              // A refresh can restore the playhead without a timeline update.
+              onRefresh: (self) => syncActive(self.animation?.time() ?? 0),
             },
-            onUpdate: () =>
-              setActive(
-                timeline.time() < 0.82 ? 0 : timeline.time() < 1.82 ? 1 : 2,
-              ),
+            onUpdate: () => syncActive(timeline.time()),
           });
           timeline.to({}, { duration: 0.45 });
           panels.slice(1).forEach((panel, index) => {
