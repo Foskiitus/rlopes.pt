@@ -56,7 +56,7 @@
       "alt": "Página inicial da Loprim3D com a coleção MinoZoo de porta-chaves de animais articulados."
     },
     "photocelos": {
-      "description": "Uma plataforma para descobrir o património de Barcelos através de fotografias panorâmicas de 360°.",
+      "description": "Uma aplicação dedicada ao património de Barcelos com fotografias panorâmicas a 360°. Esteve ativa cerca de quatro anos e foi descontinuada.",
       "alt": "Captura de arquivo do PhotoCelos, plataforma de património de Barcelos com fotografias panorâmicas de 360°."
     },
     "belofer": {
@@ -92,7 +92,7 @@
     "experimentsNote": "Projetos pessoais e exercícios de aprendizagem.",
     "expand": "Ver projetos",
     "collapse": "Recolher os projetos pessoais",
-    "recovered": "Aplicações de arquivo"
+    "recovered": "Aplicação de arquivo"
   },
   "services": {
     "title": "O seu negócio. As suas ferramentas.",

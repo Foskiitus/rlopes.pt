@@ -1,6 +1,6 @@
 import { getTranslations } from "next-intl/server";
 import { ArrowUpRight, Plus } from "lucide-react";
-import { archivedProjects, projects, type Project } from "@/data/projects";
+import { archivedProjects, type Project } from "@/data/projects";
 import { ProjectImage } from "./ProjectImage";
 
 // Recovered from the V2.4 SelectedWork Git blob; provenance in docs/V2.5.1.md.
@@ -72,7 +72,7 @@ export async function SecondaryProjects() {
         <h3>{a("commercial")}</h3>
       </div>
       <div className="commercial-grid">
-        {projects
+        {archivedProjects
           .filter((project) => project.group === "commercial")
           .map(collectionProject)}
       </div>
@@ -80,7 +80,10 @@ export async function SecondaryProjects() {
         <h3>{a("recovered")}</h3>
       </div>
       <div className="archive-grid">
-        {archivedProjects.map(collectionProject)}
+        {archivedProjects
+          .filter((project) => project.archiveOrder)
+          .sort((a, b) => a.archiveOrder! - b.archiveOrder!)
+          .map(collectionProject)}
       </div>
       <details className="experiments">
         <summary>
@@ -92,12 +95,9 @@ export async function SecondaryProjects() {
           </span>
         </summary>
         <p className="experiments-intro">{a("experimentsNote")}</p>
-        {projects
+        {archivedProjects
           .filter(
-            (project) =>
-              project.group === "personal" &&
-              !project.featuredOrder &&
-              !project.archiveOrder,
+            (project) => project.group === "personal" && !project.archiveOrder,
           )
           .map((project) => (
             <article

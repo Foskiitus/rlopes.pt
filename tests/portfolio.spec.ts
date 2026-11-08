@@ -37,7 +37,7 @@ for (const locale of ["fr", "pt", "en"]) {
       await expect(
         page.locator('meta[property="og:description"]'),
       ).toHaveAttribute("content", copy[locale].meta.description);
-      await expect(page.locator(".project-panel")).toHaveCount(2);
+      await expect(page.locator(".project-panel")).toHaveCount(3);
       await expect(page.locator(".archive-grid")).toHaveCount(1);
       await expect(page.locator("details.experiments")).not.toHaveAttribute(
         "open",
@@ -222,7 +222,12 @@ test("desktop scroll transitions both ways and exits to contact", async ({
   });
   await next.click();
   await expect(page.locator(".project-loprim3d")).toHaveCSS("opacity", "1");
+  await expect(next).toBeEnabled();
+  await next.click();
+  await expect(page.locator(".project-photocelos")).toHaveCSS("opacity", "1");
   await expect(next).toBeDisabled();
+  await prev.click();
+  await expect(page.locator(".project-loprim3d")).toHaveCSS("opacity", "1");
   await prev.click();
   await expect(page.locator(".project-spooliq")).toHaveCSS("opacity", "1");
   await page
@@ -260,7 +265,7 @@ test("reduced motion and explicit list show every featured project", async ({
   await page.emulateMedia({ reducedMotion: "reduce" });
   await page.goto("/en");
   await expect(page.locator(".is-animated")).toHaveCount(0);
-  for (const id of ["spooliq", "loprim3d"])
+  for (const id of ["spooliq", "loprim3d", "photocelos"])
     await expect(page.locator(".project-" + id)).toHaveCSS("opacity", "1");
   await page.emulateMedia({ reducedMotion: "no-preference" });
   await expect(page.locator(".work-gallery")).toHaveClass(/is-animated/);
@@ -326,7 +331,7 @@ test("no-JavaScript content and direct contact remain available", async ({
   const page = await context.newPage();
   await page.goto("http://localhost:3100/en");
   await expect(page.locator("h1")).toContainText(copy.en.hero.line1);
-  await expect(page.locator(".project-panel")).toHaveCount(2);
+  await expect(page.locator(".project-panel")).toHaveCount(3);
   await expect(
     page.locator('a[href="mailto:contact@rlopes.pt"]').first(),
   ).toBeVisible();
@@ -396,7 +401,11 @@ for (const locale of ["fr", "pt", "en"]) {
       await page.goto("/" + locale);
       const work = page.locator("#work");
       const selected = projects.filter((p) => p.featuredOrder);
-      expect(selected.map((p) => p.id)).toEqual(["spooliq", "loprim3d"]);
+      expect(selected.map((p) => p.id)).toEqual([
+        "spooliq",
+        "loprim3d",
+        "photocelos",
+      ]);
       await expect(work.locator("[data-project-id]")).toHaveCount(9);
       for (const project of selected) {
         const article = work.locator('[data-project-id="' + project.id + '"]');
@@ -488,8 +497,8 @@ for (const locale of ["fr", "pt", "en"]) {
           .evaluateAll((panels) =>
             panels.map((panel) => getComputedStyle(panel).backgroundColor),
           );
-        expect(new Set(surfaces).size).toBe(2);
-        await expect(page.locator(".project-panel img")).toHaveCount(2);
+        expect(new Set(surfaces).size).toBe(3);
+        await expect(page.locator(".project-panel img")).toHaveCount(3);
         expect(
           await page.evaluate(
             () => document.documentElement.scrollWidth <= innerWidth,
@@ -677,7 +686,7 @@ for (const locale of ["fr", "pt", "en"]) {
       await expect(
         page.locator('.project-nav a[aria-current="true"]'),
       ).toHaveAttribute("href", "#loprim3d");
-      for (const id of ["spooliq", "loprim3d"]) {
+      for (const id of ["spooliq", "loprim3d", "photocelos"]) {
         await page.locator('.project-nav a[href="#' + id + '"]').click();
         await expect(page).toHaveURL(new RegExp("#" + id + "$"));
         await expect(
@@ -691,11 +700,11 @@ for (const locale of ["fr", "pt", "en"]) {
       await page.goBack();
       await expect(
         page.locator('.project-nav a[aria-current="true"]'),
-      ).toHaveAttribute("href", "#spooliq");
+      ).toHaveAttribute("href", "#loprim3d");
       await page.goForward();
       await expect(
         page.locator('.project-nav a[aria-current="true"]'),
-      ).toHaveAttribute("href", "#loprim3d");
+      ).toHaveAttribute("href", "#photocelos");
       await expect(page.locator(".pin-spacer")).toHaveCount(1);
     },
   );
@@ -705,7 +714,13 @@ test("native project navigation follows forward and backward scrolling", async (
 }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto("/fr");
-  for (const id of ["spooliq", "loprim3d", "spooliq"]) {
+  for (const id of [
+    "spooliq",
+    "loprim3d",
+    "photocelos",
+    "loprim3d",
+    "spooliq",
+  ]) {
     await page
       .locator("#" + id)
       .evaluate((el) =>

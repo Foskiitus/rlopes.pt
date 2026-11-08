@@ -56,7 +56,7 @@
       "alt": "Loprim3D homepage featuring the MinoZoo collection of articulated animal keyrings."
     },
     "photocelos": {
-      "description": "A platform for exploring the heritage of Barcelos through 360-degree panoramic photography.",
+      "description": "A web application exploring the heritage of Barcelos through 360° panoramic photography. Active for around four years, now discontinued.",
       "alt": "Archived PhotoCelos screenshot, a platform exploring the heritage of Barcelos through 360-degree panoramic photography."
     },
     "belofer": {
@@ -92,7 +92,7 @@
     "experimentsNote": "Personal projects and learning exercises.",
     "expand": "See the projects",
     "collapse": "Collapse personal projects",
-    "recovered": "Archived applications"
+    "recovered": "Archived application"
   },
   "services": {
     "title": "Your business. Your tools.",
