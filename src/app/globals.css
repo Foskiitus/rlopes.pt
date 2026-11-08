@@ -2103,6 +2103,89 @@ svg {
   }
 }
 
+/* Desktop opening: shared gutters, full-width stage, viewport-sized pin. */
+@media (min-width: 1100px) {
+  .hero {
+    max-width: none;
+    grid-template-columns: minmax(0, 1fr) 340px;
+    gap: 48px;
+    padding: 24px 32px 28px;
+  }
+  .hero .hero-emphasis {
+    margin-left: 8%;
+  }
+  .work-section {
+    max-width: none;
+  }
+  .work-gallery {
+    display: block;
+  }
+  .project-nav {
+    top: 76px;
+    min-height: 56px;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 32px;
+    border-right: 0;
+    border-block: 1px solid var(--line);
+  }
+  .project-nav a {
+    padding-inline: 14px;
+  }
+  .work-gallery.is-animated {
+    /* 88px pin offset + 12px clearance below the stage. */
+    height: calc(100svh - 100px);
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 56px minmax(0, 1fr);
+  }
+  .is-animated .project-nav {
+    height: auto;
+    align-self: auto;
+    padding: 4px 168px 4px 32px;
+  }
+  .is-animated .gallery-controls {
+    top: 4px;
+    right: 32px;
+    bottom: auto;
+    left: auto;
+    gap: 12px;
+  }
+  .project-spooliq .project-image img {
+    width: min(100%, 1280px);
+    left: 50%;
+    top: -90px;
+    transform: translateX(-50%);
+  }
+  .project-loprim3d .project-art,
+  .project-photocelos .project-art {
+    padding: 16px 32px;
+  }
+  .project-loprim3d .project-image,
+  .project-photocelos .project-image {
+    max-width: none;
+  }
+  .is-animated .project-photocelos .project-image {
+    aspect-ratio: auto;
+  }
+  .project-information {
+    padding: 20px 32px 24px;
+    gap: 32px;
+  }
+  .is-animated .project-information {
+    min-height: 108px;
+  }
+  .project-copy {
+    min-width: 0;
+    gap: 24px;
+  }
+  .project-description {
+    max-width: 52ch;
+  }
+}
+
 /* Keep GSAP's cached pin widths inside the viewport until its resize refresh. */
 @media (min-width: 1100px) {
   .work-section > .pin-spacer {

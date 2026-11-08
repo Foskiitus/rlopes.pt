@@ -31,8 +31,8 @@ export function DesktopGalleryMotion({
           );
           element.classList.add("is-animated");
           gsap.set(panels.slice(1), {
-            opacity: 0,
-            y: 30,
+            autoAlpha: 0,
+            y: 16,
             pointerEvents: "none",
           });
           const setActive = (index: number) => {
@@ -42,8 +42,9 @@ export function DesktopGalleryMotion({
               panel.style.pointerEvents = i === index ? "auto" : "none";
             });
           };
+          const handoff = 0.66;
           const syncActive = (time: number) =>
-            setActive(Math.min(count - 1, Math.floor(time + 0.18)));
+            setActive(Math.min(count - 1, Math.floor(time + 1 - handoff)));
           setActive(0);
           const timeline = gsap.timeline({
             defaults: { ease: "none" },
@@ -67,8 +68,13 @@ export function DesktopGalleryMotion({
             const at = index + 0.5;
             const image = panel.querySelector(".project-image");
             timeline
-              .to(panels[index], { opacity: 0, y: -24, duration: 0.3 }, at)
-              .to(panel, { opacity: 1, y: 0, duration: 0.4 }, at + 0.08)
+              // Complete the outgoing panel before revealing the next one.
+              .to(panels[index], { autoAlpha: 0, y: -16, duration: 0.16 }, at)
+              .to(
+                panel,
+                { autoAlpha: 1, y: 0, duration: 0.28 },
+                index + handoff,
+              )
               .fromTo(
                 image,
                 {
@@ -81,9 +87,10 @@ export function DesktopGalleryMotion({
                 {
                   clipPath: "inset(0 0 0 0 round 14px)",
                   scale: 1,
-                  duration: 0.45,
+                  duration: 0.34,
+                  immediateRender: false,
                 },
-                at + 0.06,
+                index + handoff,
               );
           });
           timeline.to({}, { duration: 0.5 });
