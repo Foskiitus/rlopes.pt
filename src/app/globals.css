@@ -2102,3 +2102,16 @@ svg {
     object-fit: contain;
   }
 }
+
+/* Keep GSAP's cached pin widths inside the viewport until its resize refresh. */
+@media (min-width: 1100px) {
+  .work-section > .pin-spacer {
+    max-width: 100%;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .work-gallery.is-animated {
+    min-width: 0;
+    /* Override the pixel max-width written inline by ScrollTrigger. */
+    max-width: 100% !important;
+  }
+}
