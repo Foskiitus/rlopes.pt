@@ -28,7 +28,7 @@ A prospective client reviews capabilities and authentic projects, then describes
 
 ## Capabilities and Constraints
 
-Preserve Git history, work on v2, do not deploy or merge production. Remove CV. No invented achievements, clients, metrics or screenshots. Keep project dates and technical stacks in internal records; show concise outcomes publicly. Never import recovered databases or business backups. Essential unverified legal information remains a documented launch item. Native scroll, mobile and reduced-motion fallbacks are mandatory.
+Preserve Git history. V2.5 is in production on master; V2.5.1 works on fix/restore-portfolio-archive based on the latest master. Do not push, deploy or merge without owner approval; v2 remains historical. Remove CV. No invented achievements, clients, metrics or screenshots. Keep project dates and technical stacks in internal records; show concise outcomes publicly. Never import recovered databases or business backups. Essential unverified legal information remains a documented launch item. Native scroll, mobile and reduced-motion fallbacks are mandatory.
 
 ## Brand Commitments
 

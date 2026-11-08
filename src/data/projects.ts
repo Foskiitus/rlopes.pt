@@ -62,21 +62,20 @@ export const projects: Project[] = [
     technologies: ["Shopify"],
   },
   {
-    id: "belofer",
-    name: "Belofer",
-    featuredOrder: 3,
-    group: "commercial",
-    status: "archived",
-    image: "/portfolio/web/belofer.webp",
-    width: 960,
-    height: 492,
-  },
-  {
     id: "tecniwall",
     name: "Tecniwall",
     group: "commercial",
     status: "archived",
     image: "/portfolio/web/tecniwall.webp",
+    width: 960,
+    height: 492,
+  },
+  {
+    id: "belofer",
+    name: "Belofer",
+    group: "commercial",
+    status: "archived",
+    image: "/portfolio/web/belofer.webp",
     width: 960,
     height: 492,
   },
@@ -144,7 +143,7 @@ export const projects: Project[] = [
     name: "PhotoCelos",
     group: "personal",
     status: "archived",
-    archiveOrder: 2,
+    featuredOrder: 3,
     image: "/portfolio/web/photocelos.webp",
     width: 960,
     height: 492,
@@ -208,6 +207,5 @@ export const projects: Project[] = [
 export const featuredProjects = projects
   .filter((p) => p.featuredOrder)
   .sort((a, b) => a.featuredOrder! - b.featuredOrder!);
-export const archivedProjects = projects
-  .filter((p) => p.archiveOrder)
-  .sort((a, b) => a.archiveOrder! - b.archiveOrder!);
+// A featured historical project keeps its status, but never appears twice.
+export const archivedProjects = projects.filter((p) => !p.featuredOrder);

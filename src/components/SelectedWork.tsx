@@ -3,6 +3,7 @@ import { ArrowUpRight } from "lucide-react";
 import { featuredProjects } from "@/data/projects";
 import { ProjectImage } from "./ProjectImage";
 import { WorkGallery } from "./WorkGallery";
+import { SecondaryProjects } from "./SecondaryProjects";
 
 export async function SelectedWork() {
   const t = await getTranslations("work");
@@ -33,7 +34,7 @@ export async function SelectedWork() {
                   height={project.height}
                   sizes={
                     project.id === "spooliq"
-                      ? "(min-width: 1100px) 900px, (min-width: 768px) 90vw, 110vw"
+                      ? "(min-width: 1280px) 1280px, (min-width: 1100px) 100vw, (min-width: 768px) 90vw, 110vw"
                       : "(min-width: 1100px) 76vw, (min-width: 768px) 85vw, 100vw"
                   }
                 />
@@ -67,6 +68,7 @@ export async function SelectedWork() {
           </article>
         ))}
       </WorkGallery>
+      <SecondaryProjects />
     </section>
   );
 }
