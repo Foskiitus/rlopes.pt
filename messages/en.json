@@ -293,6 +293,13 @@
     "projects": "Work",
     "otherProjects": "Other projects",
     "more": "Explore the project",
+    "compare": {
+      "before": "Before",
+      "after": "After",
+      "control": "Compare the store before and after",
+      "caption": "Drag to compare the homepage before and after the new theme.",
+      "beforeAlt": "Previous Loprim3D homepage: a large photo of MinoZoo keyrings, a centred title and a single button."
+    },
     "galleryMobile": "Loprim3D homepage on a phone, showing the cart and direct add buttons for keyrings.",
     "galleryProduct": "Product page for the Toucan keyring on Loprim3D: quantity pricing, character selection and add to cart."
   },

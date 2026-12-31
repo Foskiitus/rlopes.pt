@@ -293,6 +293,13 @@
     "projects": "Projets",
     "otherProjects": "Autres projets",
     "more": "Découvrir le projet",
+    "compare": {
+      "before": "Avant",
+      "after": "Après",
+      "control": "Comparer la boutique avant et après",
+      "caption": "Faites glisser pour comparer la page d’accueil avant et après le nouveau thème.",
+      "beforeAlt": "Ancienne page d’accueil de Loprim3D : grande photo des porte-clés MinoZoo, un titre centré et un seul bouton."
+    },
     "galleryMobile": "Page d’accueil de Loprim3D sur mobile, avec le panier et l’ajout direct des porte-clés.",
     "galleryProduct": "Fiche produit du porte-clés Toucan sur Loprim3D : prix par lot, choix des personnages et ajout au panier."
   },

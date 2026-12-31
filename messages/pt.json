@@ -293,6 +293,13 @@
     "projects": "Projetos",
     "otherProjects": "Outros projetos",
     "more": "Conhecer o projeto",
+    "compare": {
+      "before": "Antes",
+      "after": "Depois",
+      "control": "Comparar a loja antes e depois",
+      "caption": "Arraste para comparar a página inicial antes e depois do novo tema.",
+      "beforeAlt": "Página inicial antiga da Loprim3D: fotografia grande dos porta-chaves MinoZoo, um título centrado e um único botão."
+    },
     "galleryMobile": "Página inicial da Loprim3D no telemóvel, com o carrinho e a adição direta de porta-chaves.",
     "galleryProduct": "Página do porta-chaves Tucano na Loprim3D: preços por quantidade, escolha das personagens e adição ao carrinho."
   },
