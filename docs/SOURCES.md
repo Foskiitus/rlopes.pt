@@ -10,7 +10,7 @@ The baseline files remain recoverable through Git history. No unrelated uncommit
 
 ## Project evidence
 
-The final V2.5.1 owner selection (8 November 2026) features SpoolIQ, Loprim3D and PhotoCelos, followed by exactly six secondary projects: Tecniwall, Belofer, Gestão de Stocks, Tarefas+, Evently and TempoApp. All nine original records and assets remain intact; these are homepage presentations, not new case-study routes.
+The final V2.5.1 owner selection (8 November 2026) features SpoolIQ, Loprim3D and PhotoCelos, followed by exactly six secondary projects: Tecniwall, Belofer, Gestão de Stocks, Tarefas+, Evently and TempoApp. All nine original records and assets remain intact; these are homepage presentations. Since 31 December 2026, SpoolIQ, Loprim3D and PhotoCelos also have case-study pages at `/{locale}/projects/{id}`.
 
 | Project | Evidence | Presentation and limit |
 | --- | --- | --- |
@@ -32,6 +32,8 @@ Other original portfolio assets are preserved in `public/portfolio` without unsu
 
 - `public/projects/spooliq-dashboard.webp`: downloaded from [SpoolIQ's public dashboard image](https://spooliq.io/images/landing/dashboard-overview.webp), resized/encoded locally to 1600 × 1600 WebP. UI figures are part of the authentic public product image, not portfolio performance claims.
 - `public/projects/loprim3d.webp`: owner-supplied 2880 × 1800 capture of the public homepage with its new theme, received 31 December 2026. WebP. No fabricated content or redrawn interface.
+- `public/projects/loprim3d-{produto,mobile}.webp`: owner-supplied captures of a product page (2880 × 1800) and the mobile homepage (1170 × 2532), received 31 December 2026.
+- Case-study copy: public SpoolIQ and Loprim3D sites read on 31 December 2026, plus the PhotoCelos history in `src/data/projects.ts`. No results or metrics are claimed.
 - `public/portfolio/**`: original repository images and SVGs, retained without creative alteration.
 - `public/ricardo-lopes.webp`: copied from original `src/assets/foto_perfil.webp`. It is an existing stylized illustration, not a new photograph or invented portrait. Alt text identifies it as an illustration; it remains in About.
 - `public/og/{fr,pt,en}.png`: 1200 × 630 share graphics rendered from the portfolio's own title copy, colors and locally licensed fonts.

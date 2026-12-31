@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
+import { detailPaths } from "../src/data/pages.ts";
 
 const mode = process.argv[2];
 assert.ok(
@@ -24,14 +25,24 @@ assert.equal(
 );
 const origin = "https://rlopes.pt";
 const locales = ["fr", "pt", "en"];
-const paths = ["", "/legal", "/privacy"];
+const paths = [
+  ...["", "/legal", "/privacy"].map((path) => ({
+    fr: path,
+    pt: path,
+    en: path,
+  })),
+  ...detailPaths,
+];
+const titles = new Set();
+const descriptions = new Set();
 const attrs = (tag) =>
   Object.fromEntries(
     [...tag.matchAll(/([^\s=<>]+)="([^"]*)"/g)].map((m) => [m[1], m[2]]),
   );
 const pages = [];
 for (const locale of locales) {
-  for (const path of paths) {
+  for (const localized of paths) {
+    const path = localized[locale];
     const route = "/" + locale + path;
     const html = readFileSync(root + locale + path + ".html", "utf8");
     const meta = [...html.matchAll(/<meta\b[^>]*>/g)].map((m) => attrs(m[0]));
@@ -46,6 +57,9 @@ for (const locale of locales) {
     );
     assert.ok(html.match(/<title>([^<]+)<\/title>/)?.[1], route + " title");
     assert.ok(value("description"), route + " description");
+    titles.add(html.match(/<title>([^<]+)<\/title>/)[1]);
+    descriptions.add(value("description"));
+    assert.equal(html.match(/<h1\b/g)?.length, 1, route + " single h1");
     assert.equal(
       links.find((l) => l.rel === "canonical")?.href,
       origin + route,
@@ -64,7 +78,7 @@ for (const locale of locales) {
     ]) {
       assert.equal(
         alternate.find((l) => (l.hrefLang || l.hreflang) === language)?.href,
-        origin + "/" + target + path,
+        origin + "/" + target + localized[target],
       );
     }
     const robots = value("robots")?.split(/,\s*/).sort();
@@ -99,6 +113,8 @@ for (const locale of locales) {
     pages.push(origin + route);
   }
 }
+assert.equal(titles.size, pages.length, "Unique titles");
+assert.equal(descriptions.size, pages.length, "Unique descriptions");
 const sitemap = readFileSync(root + "sitemap.xml.body", "utf8");
 assert.deepEqual(
   [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]).sort(),
@@ -120,5 +136,5 @@ assert.match(
   /name="robots" content="noindex,nofollow"/,
 );
 console.log(
-  `SEO ${mode}: 9 pages, canonical URLs, languages, sharing metadata, JSON-LD, sitemap and robots passed.`,
+  `SEO ${mode}: ${pages.length} pages, canonical URLs, languages, sharing metadata, JSON-LD, sitemap and robots passed.`,
 );

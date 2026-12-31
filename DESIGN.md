@@ -313,3 +313,5 @@ The six secondary projects are Tecniwall, Belofer, Gestão de Stocks, Tarefas+, 
 Primary copy remains 16px; secondary links and status are 14px with existing 44px link targets. Recovered secondary titles retain their contextual 19–23px sizes, below the flagship scale. The collection uses existing paper, surface, line, muted and radius tokens. Commercial gaps are 32px on mobile and 28px on desktop; archived gaps are 28px. Section padding is 24px/48px on phones and 40px/72px from 1024px. No technology badges, numbering, large archive stages or new animations.
 
 The services list presents creation, hosting, maintenance and custom applications. A compact FAQ of native disclosures sits between About and Contact: 60px minimum summary height, 16px answers and line separators. Answers stay in the static HTML and work without JavaScript.
+
+Service and project pages share DetailPage: breadcrumb, title with lead and contact action, optional authentic captures, ruled text sections and related links. Service addresses are translated in `src/data/pages.ts`, the single source for routes, language switching, hreflang and sitemap.

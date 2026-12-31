@@ -419,7 +419,11 @@ for (const locale of ["fr", "pt", "en"]) {
           "alt",
           copy[locale].projects[project.id].alt,
         );
-        await expect(article.locator("a")).toHaveAttribute(
+        await expect(article.locator("a.project-case")).toHaveAttribute(
+          "href",
+          "/" + locale + "/projects/" + project.id,
+        );
+        await expect(article.locator("a.project-link")).toHaveAttribute(
           "href",
           project.url || project.image,
         );

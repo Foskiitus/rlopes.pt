@@ -27,6 +27,8 @@ export type Project = {
   image: string;
   width: number;
   height: number;
+  // Extra case-study images; alt is a message key.
+  gallery?: { src: string; alt: string; width: number; height: number }[];
   url?: string;
   github?: string;
   featuredOrder?: number;
@@ -57,6 +59,20 @@ export const projects: Project[] = [
     image: "/projects/loprim3d.webp",
     width: 2880,
     height: 1800,
+    gallery: [
+      {
+        src: "/projects/loprim3d-produto.webp",
+        alt: "detail.galleryProduct",
+        width: 2880,
+        height: 1800,
+      },
+      {
+        src: "/projects/loprim3d-mobile.webp",
+        alt: "detail.galleryMobile",
+        width: 1170,
+        height: 2532,
+      },
+    ],
     url: "https://loprim3d.fr",
     featuredOrder: 2,
     technologies: ["Shopify"],

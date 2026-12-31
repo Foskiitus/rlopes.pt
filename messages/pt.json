@@ -283,5 +283,241 @@
     "home": "Voltar ao início",
     "unexpected": "Ocorreu um problema.",
     "retry": "Tentar novamente"
+  },
+  "detail": {
+    "home": "Início",
+    "breadcrumb": "Localização na página",
+    "cta": "Falar do seu projeto",
+    "otherServices": "Outros serviços",
+    "services": "Serviços",
+    "projects": "Projetos",
+    "otherProjects": "Outros projetos",
+    "more": "Conhecer o projeto",
+    "galleryMobile": "Página inicial da Loprim3D no telemóvel, com o carrinho e a adição direta de porta-chaves.",
+    "galleryProduct": "Página do porta-chaves Tucano na Loprim3D: preços por quantidade, escolha das personagens e adição ao carrinho."
+  },
+  "servicePages": {
+    "creation": {
+      "metaTitle": "Criação de websites em La Ciotat e à distância | Ricardo Lopes",
+      "metaDescription": "Criação de websites de apresentação e lojas online para empresas e profissionais independentes, em La Ciotat, Marselha ou à distância. Peça um orçamento.",
+      "title": "Criação de websites",
+      "lead": "Um website de apresentação ou uma loja online que explica o que faz e dá vontade de o contactar.",
+      "sections": [
+        {
+          "title": "Para que necessidades?",
+          "text": "Crio websites para empresas e profissionais independentes, seja para a primeira presença online ou para substituir um website ultrapassado.",
+          "items": [
+            "Um website para apresentar o negócio, os serviços e a zona de atuação",
+            "Uma loja online para mostrar os produtos e vendê-los",
+            "A renovação de um website que já não corresponde à empresa"
+          ]
+        },
+        {
+          "title": "Como decorre a criação?",
+          "text": "Fala diretamente comigo, da primeira mensagem à publicação.",
+          "items": [
+            "Definir: necessidades, prioridades e âmbito",
+            "Desenhar: estrutura, conteúdo e interface",
+            "Desenvolver: construção, testes e ajustes",
+            "Lançar: publicação e passagem de conhecimento"
+          ]
+        },
+        {
+          "title": "Fácil de ler no telemóvel e no Google",
+          "text": "O website é pensado para ser confortável no telemóvel e no computador. Os títulos, as descrições e a estrutura das páginas são trabalhados para que os motores de pesquisa compreendam o negócio. Nenhuma posição nos resultados pode ser garantida."
+        },
+        {
+          "title": "O que determina o preço?",
+          "text": "Cada projeto tem um orçamento próprio. Três elementos pesam mais:",
+          "items": [
+            "O número de páginas e de idiomas",
+            "As funcionalidades: formulário, venda online, área de cliente",
+            "Os textos e as fotografias já disponíveis ou por preparar"
+          ]
+        }
+      ]
+    },
+    "hosting": {
+      "metaTitle": "Alojamento de websites, domínio e HTTPS | Ricardo Lopes",
+      "metaDescription": "Alojamento de websites com domínio e ligação segura HTTPS para empresas e profissionais independentes, em La Ciotat ou à distância. Um único interlocutor.",
+      "title": "Alojamento de websites",
+      "lead": "O seu website online, com domínio e ligação segura, sem ter de tratar da parte técnica.",
+      "sections": [
+        {
+          "title": "O que inclui o alojamento",
+          "text": "O alojamento é o serviço que torna o website acessível na internet. Eu trato da configuração.",
+          "items": [
+            "A publicação do website",
+            "A configuração do domínio",
+            "A ligação segura HTTPS"
+          ]
+        },
+        {
+          "title": "Qual é a diferença entre alojamento e domínio?",
+          "text": "O domínio é o endereço do website, por exemplo rlopes.pt. O alojamento é o local onde o website está instalado. Ambos são necessários e renovam-se separadamente. Confirme sempre que o domínio está registado em seu nome."
+        },
+        {
+          "title": "O seu website já está online noutro serviço?",
+          "text": "Mudar de alojamento é muitas vezes possível. Primeiro analiso o website atual, a tecnologia e os acessos disponíveis, e depois indico o que pode ser transferido."
+        },
+        {
+          "title": "Alojamento e manutenção",
+          "text": "O alojamento mantém o website acessível. A manutenção fá-lo evoluir: atualizações, correções e alterações de conteúdo. Os dois serviços podem ficar no mesmo orçamento."
+        }
+      ]
+    },
+    "maintenance": {
+      "metaTitle": "Manutenção de websites para empresas | Ricardo Lopes",
+      "metaDescription": "Atualizações, correções e alterações de conteúdo: manutenção de websites para empresas e profissionais independentes, em La Ciotat, Marselha ou à distância.",
+      "title": "Manutenção de websites",
+      "lead": "Um website fiável e atual, com uma pessoa a quem escrever quando algo precisa de mudar.",
+      "sections": [
+        {
+          "title": "O que a manutenção abrange",
+          "text": "O conteúdo exato é definido consigo e fica descrito no orçamento.",
+          "items": [
+            "As atualizações técnicas do website e dos seus componentes",
+            "A correção dos problemas encontrados",
+            "As alterações de textos, imagens e informações práticas"
+          ]
+        },
+        {
+          "title": "Porquê cuidar de um website?",
+          "text": "Um website depende de software que evolui. Sem atualizações, podem ficar abertas falhas de segurança conhecidas e algumas funções podem deixar de funcionar. Horários ou preços desatualizados também fazem perder contactos."
+        },
+        {
+          "title": "Assumir um website criado por outra pessoa",
+          "text": "É possível, dependendo da tecnologia utilizada e dos acessos de que dispõe. Começo por analisar o website para lhe dizer o que pode ser mantido, melhorado ou refeito."
+        },
+        {
+          "title": "Que informação deve preparar?",
+          "text": "Para uma primeira resposta útil, indique no formulário:",
+          "items": [
+            "O endereço do website",
+            "O que não funciona ou precisa de mudar",
+            "Os acessos que possui: alojamento, domínio, administração"
+          ]
+        }
+      ]
+    },
+    "applications": {
+      "metaTitle": "Aplicações web à medida para empresas | Ricardo Lopes",
+      "metaDescription": "Desenvolvimento de aplicações web à medida para simplificar a gestão de empresas: stocks, produção e custos. A partir de La Ciotat, em França, ou à distância.",
+      "title": "Aplicações web à medida",
+      "lead": "Uma ferramenta adaptada à sua forma de trabalhar, quando as folhas de cálculo já não chegam.",
+      "sections": [
+        {
+          "title": "Quando faz sentido uma aplicação",
+          "text": "Uma aplicação web abre no navegador e pode ser partilhada por várias pessoas. Torna-se útil em situações concretas:",
+          "items": [
+            "Um ficheiro Excel importante depende de um único computador",
+            "A mesma informação é introduzida várias vezes",
+            "O stock, as encomendas ou os custos são difíceis de acompanhar"
+          ]
+        },
+        {
+          "title": "Experiência no terreno",
+          "text": "Antes de desenvolver aplicações, geria um armazém têxtil. A minha primeira ferramenta respondia a um problema de stock que vivia todos os dias. Mais tarde, o meu negócio de impressão 3D deu origem ao SpoolIQ."
+        },
+        {
+          "title": "Como começar?",
+          "text": "Partimos do trabalho real: quem faz o quê, com que informação e onde se perde tempo. O primeiro âmbito é reduzido de propósito, para resolver o problema principal antes de acrescentar funções."
+        },
+        {
+          "title": "Aplicação à medida ou software existente?",
+          "text": "Se um software do mercado já responde ao que precisa, costuma ser a escolha mais simples. O desenvolvimento à medida justifica-se quando a sua forma de trabalhar não cabe numa ferramenta padrão."
+        }
+      ]
+    }
+  },
+  "projectPages": {
+    "spooliq": {
+      "metaTitle": "SpoolIQ, software de gestão para impressão 3D | Ricardo Lopes",
+      "metaDescription": "O projeto SpoolIQ: uma aplicação web que liga produção, stocks, custos e vendas em negócios de impressão 3D, criada por Ricardo Lopes.",
+      "title": "SpoolIQ, a gestão de um negócio de impressão 3D",
+      "lead": "Uma aplicação web que reúne produção, stocks, custos e vendas para quem vende produtos impressos em 3D.",
+      "sections": [
+        {
+          "title": "O problema",
+          "text": "O SpoolIQ nasceu no meu próprio negócio, a Loprim3D. Com mais produtos, bobinas, encomendas e impressoras de marcas diferentes, tornou-se difícil manter a produção, os custos, o stock e as vendas ligados entre si."
+        },
+        {
+          "title": "A solução",
+          "text": "Uma única ferramenta, em vez de informação espalhada por folhas de cálculo e aplicações.",
+          "items": [
+            "Encomendas de produção e agenda das impressoras",
+            "Controlo de bobinas, componentes e produtos acabados",
+            "Cálculo do custo: material, máquina, eletricidade, mão de obra e montagem",
+            "Comparação dos custos com os preços e as comissões de venda"
+          ]
+        },
+        {
+          "title": "Uma escolha técnica concreta",
+          "text": "Os ficheiros de produção são analisados diretamente no navegador. Não é preciso enviá-los para o SpoolIQ para extrair os dados."
+        },
+        {
+          "title": "Hoje",
+          "text": "O SpoolIQ está online em vários idiomas e é usado todos os dias para gerir a Loprim3D. As dificuldades encontradas na produção orientam as melhorias seguintes."
+        }
+      ]
+    },
+    "loprim3d": {
+      "metaTitle": "Loprim3D, loja online em Shopify | Ricardo Lopes",
+      "metaDescription": "O projeto Loprim3D: uma loja online em Shopify de porta-chaves articulados impressos em 3D em La Ciotat, criada e gerida por Ricardo Lopes.",
+      "title": "Loprim3D, uma loja online de porta-chaves articulados",
+      "lead": "A minha própria loja: porta-chaves MinoZoo impressos e montados em La Ciotat, vendidos online.",
+      "sections": [
+        {
+          "title": "O contexto",
+          "text": "A Loprim3D é a minha oficina de impressão 3D. A loja apresenta a coleção MinoZoo: personagens articuladas e cenários em miniatura, a partir de modelos do designer 3DGOB, fabricados com licença comercial."
+        },
+        {
+          "title": "O que a loja devia facilitar",
+          "text": "O catálogo tem muitas personagens a um preço baixo. Escolher e juntar várias tinha de ser simples.",
+          "items": [
+            "Adicionar uma personagem ao carrinho a partir da página inicial",
+            "Compor um conjunto de três personagens",
+            "Ver o preço por quantidade, com desconto aplicado automaticamente",
+            "Comprar com a mesma facilidade no telemóvel"
+          ]
+        },
+        {
+          "title": "O trabalho realizado",
+          "text": "A loja funciona com Shopify, que trata do carrinho e da encomenda. O novo tema põe os preços, as personagens e a adição ao carrinho em primeiro plano."
+        },
+        {
+          "title": "O que este projeto traz ao seu",
+          "text": "Conheço a venda online dos dois lados: a criação da loja, mas também o dia a dia das encomendas, do stock e dos envios."
+        }
+      ]
+    },
+    "photocelos": {
+      "metaTitle": "PhotoCelos, o património de Barcelos a 360° | Ricardo Lopes",
+      "metaDescription": "O projeto PhotoCelos: uma plataforma web sobre o património de Barcelos em fotografias panorâmicas a 360°, ativa cerca de quatro anos e já descontinuada.",
+      "title": "PhotoCelos, o património de Barcelos a 360°",
+      "lead": "Uma plataforma pessoal para descobrir o património cultural e arquitetónico de Barcelos.",
+      "sections": [
+        {
+          "title": "A ideia",
+          "text": "Permitir percorrer os lugares de Barcelos a partir do navegador, com fotografias panorâmicas a 360°."
+        },
+        {
+          "title": "O projeto",
+          "text": "O PhotoCelos juntava a fotografia panorâmica e a sua apresentação na web. A plataforma esteve ativa cerca de quatro anos."
+        },
+        {
+          "title": "Os caminhos imaginados",
+          "text": "Foram pensadas duas evoluções, que não chegaram a ser realizadas:",
+          "items": [
+            "Alargar a plataforma a outros municípios",
+            "Oferecer espaços publicitários ao comércio local"
+          ]
+        },
+        {
+          "title": "Porque terminou",
+          "text": "O Google Maps desenvolveu funções semelhantes e o PhotoCelos deixou de se distinguir tanto. Decidi terminar o projeto. A captura aqui apresentada é de arquivo."
+        }
+      ]
+    }
   }
 }

@@ -44,7 +44,7 @@ for (const locale of ["fr", "pt", "en"]) {
       await expect(photo.locator(".archive-label")).toHaveText(
         copy.work.archived,
       );
-      await expect(photo.locator("a")).toHaveAttribute(
+      await expect(photo.locator("a.project-link")).toHaveAttribute(
         "href",
         "/portfolio/web/photocelos.webp",
       );
@@ -74,7 +74,7 @@ for (const locale of ["fr", "pt", "en"]) {
           "alt",
           copy.projects[project.id].alt,
         );
-        await expect(article.locator("a")).toHaveAttribute(
+        await expect(article.locator("a.project-link")).toHaveAttribute(
           "href",
           project.url || project.github || project.image,
         );
