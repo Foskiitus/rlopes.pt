@@ -3,6 +3,7 @@ export const projectTypes = [
   "application",
   "shop",
   "redesign",
+  "maintenance",
   "other",
 ] as const;
 export type ContactField = "name" | "email" | "project-type" | "message";

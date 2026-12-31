@@ -85,6 +85,16 @@ for (const locale of locales) {
       assert.equal(person?.email, "contact@rlopes.pt");
       assert.equal(person?.address?.addressLocality, "La Ciotat");
       assert.equal(person?.address?.addressCountry, "FR");
+      assert.equal(
+        json["@graph"].filter((item) => item["@type"] === "Service").length,
+        4,
+        route + " services",
+      );
+      const messages = JSON.parse(
+        readFileSync("messages/" + locale + ".json", "utf8"),
+      );
+      for (const { answer } of messages.faq.items)
+        assert.ok(html.includes(answer), route + " FAQ answer in static HTML");
     }
     pages.push(origin + route);
   }

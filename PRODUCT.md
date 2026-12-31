@@ -16,7 +16,7 @@ Businesses and independent professionals in La Ciotat and the surrounding area c
 
 ## Product Purpose
 
-Generate qualified enquiries for website and custom web application development through real work and direct contact.
+Sell website creation, hosting and maintenance (owner priority, 31 December 2026), with custom web applications as a complementary service. Generate qualified enquiries through real work and direct contact.
 
 ## Positioning
 

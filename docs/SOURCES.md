@@ -31,7 +31,7 @@ Other original portfolio assets are preserved in `public/portfolio` without unsu
 - `public/projects/gestao-stocks-dashboard.png`: owner-provided recovered application capture already in the repository, 2699 × 1955, 436,460 bytes. The owner confirms generated demonstration data. Original retained unchanged. `public/projects/gestao-stocks-dashboard.webp`: lossless optimized copy, 142,014 bytes; `scripts/optimize-stocks-image.mjs` verifies identical decoded pixels. No recovered database, backup, private stock records or modernized UI was imported.
 
 - `public/projects/spooliq-dashboard.webp`: downloaded from [SpoolIQ's public dashboard image](https://spooliq.io/images/landing/dashboard-overview.webp), resized/encoded locally to 1600 × 1600 WebP. UI figures are part of the authentic public product image, not portfolio performance claims.
-- `public/projects/loprim3d.webp`: genuine 1440 × 900 Chrome capture of the public homepage, after dismissing the site's cookie prompt. Compressed as WebP. No fabricated content or redrawn interface.
+- `public/projects/loprim3d.webp`: owner-supplied 2880 × 1800 capture of the public homepage with its new theme, received 31 December 2026. WebP. No fabricated content or redrawn interface.
 - `public/portfolio/**`: original repository images and SVGs, retained without creative alteration.
 - `public/ricardo-lopes.webp`: copied from original `src/assets/foto_perfil.webp`. It is an existing stylized illustration, not a new photograph or invented portrait. Alt text identifies it as an illustration; it remains in About.
 - `public/og/{fr,pt,en}.png`: 1200 × 630 share graphics rendered from the portfolio's own title copy, colors and locally licensed fonts.

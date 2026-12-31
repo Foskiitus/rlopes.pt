@@ -2,6 +2,14 @@ export const site = {
   url: "https://rlopes.pt",
   name: "Ricardo Lopes",
   location: { locality: "La Ciotat", countryCode: "FR" },
+  // Commercial targets confirmed in PRODUCT.md; these are not office locations.
+  areasServed: [
+    "La Ciotat",
+    "Cassis",
+    "Saint-Cyr-sur-Mer",
+    "Aubagne",
+    "Marseille",
+  ],
   email: "contact@rlopes.pt",
   github: "https://github.com/Foskiitus",
   linkedin: "https://www.linkedin.com/in/rilopes/",

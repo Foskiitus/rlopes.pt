@@ -1,7 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { hasLocale } from "next-intl";
 import { notFound } from "next/navigation";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Plus } from "lucide-react";
 import { routing } from "@/i18n/routing";
 import { Hero } from "@/components/Hero";
 import { SelectedWork } from "@/components/SelectedWork";
@@ -32,6 +32,8 @@ export default async function Home({
     title: string;
     text: string;
   }[];
+  const faq = t.raw("faq.items") as { question: string; answer: string }[];
+  const pageUrl = site.url + "/" + locale;
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -53,9 +55,20 @@ export default async function Home({
       {
         "@type": "WebSite",
         name: site.name,
+        "@id": site.url + "/#website",
         url: site.url,
         inLanguage: ["fr", "pt-PT", "en"],
+        publisher: { "@id": site.url + "/#person" },
       },
+      ...services.map((service, index) => ({
+        "@type": "Service",
+        "@id": pageUrl + "#service-" + (index + 1),
+        name: service.title,
+        description: service.text,
+        url: pageUrl + "#services",
+        provider: { "@id": site.url + "/#person" },
+        areaServed: site.areasServed.map((name) => ({ "@type": "City", name })),
+      })),
     ],
   };
   return (
@@ -121,6 +134,20 @@ export default async function Home({
               <ArrowUpRight size={16} aria-hidden="true" />
             </a>
           </div>
+        </div>
+      </section>
+      <section id="faq" className="faq wrap" aria-labelledby="faq-title">
+        <h2 id="faq-title">{t("faq.title")}</h2>
+        <div className="faq-list">
+          {faq.map((item) => (
+            <details key={item.question}>
+              <summary>
+                <h3>{item.question}</h3>
+                <Plus size={20} aria-hidden="true" />
+              </summary>
+              <p>{item.answer}</p>
+            </details>
+          ))}
         </div>
       </section>
       <section
