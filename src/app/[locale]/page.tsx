@@ -7,6 +7,7 @@ import { Hero } from "@/components/Hero";
 import { SelectedWork } from "@/components/SelectedWork";
 import { ContactForm } from "@/components/ContactForm";
 import { ProjectImage } from "@/components/ProjectImage";
+import { serviceIds, servicePath } from "@/data/pages";
 import { site } from "@/data/site";
 import { pageMetadata } from "@/lib/metadata";
 export async function generateMetadata({
@@ -62,10 +63,10 @@ export default async function Home({
       },
       ...services.map((service, index) => ({
         "@type": "Service",
-        "@id": pageUrl + "#service-" + (index + 1),
+        "@id": pageUrl + servicePath(serviceIds[index])[locale] + "#service",
         name: service.title,
         description: service.text,
-        url: pageUrl + "#services",
+        url: pageUrl + servicePath(serviceIds[index])[locale],
         provider: { "@id": site.url + "/#person" },
         areaServed: site.areasServed.map((name) => ({ "@type": "City", name })),
       })),
@@ -95,9 +96,14 @@ export default async function Home({
           </a>
         </div>
         <ul className="capability-list">
-          {services.map((service) => (
+          {services.map((service, index) => (
             <li key={service.title}>
-              <h3>{service.title}</h3>
+              <h3>
+                <a href={"/" + locale + servicePath(serviceIds[index])[locale]}>
+                  {service.title}
+                  <ArrowUpRight size={22} aria-hidden="true" />
+                </a>
+              </h3>
               <p>{service.text}</p>
             </li>
           ))}

@@ -283,5 +283,241 @@
     "home": "Return home",
     "unexpected": "Something went wrong.",
     "retry": "Try again"
+  },
+  "detail": {
+    "home": "Home",
+    "breadcrumb": "Breadcrumb",
+    "cta": "Discuss your project",
+    "otherServices": "Other services",
+    "services": "Services",
+    "projects": "Work",
+    "otherProjects": "Other projects",
+    "more": "Explore the project",
+    "galleryMobile": "Loprim3D homepage on a phone, showing the cart and direct add buttons for keyrings.",
+    "galleryProduct": "Product page for the Toucan keyring on Loprim3D: quantity pricing, character selection and add to cart."
+  },
+  "servicePages": {
+    "creation": {
+      "metaTitle": "Website design and development in La Ciotat | Ricardo Lopes",
+      "metaDescription": "Business websites and online stores for companies and independent professionals in La Ciotat, Marseille and nearby, or remotely. Request a quote.",
+      "title": "Website design and development",
+      "lead": "A business website or online store that explains what you do and makes people want to get in touch.",
+      "sections": [
+        {
+          "title": "What do you need?",
+          "text": "I create websites for businesses and independent professionals, whether it is a first online presence or a replacement for an outdated site.",
+          "items": [
+            "A business website presenting your work, your services and the area you cover",
+            "An online store to showcase and sell your products",
+            "A redesign when your current site no longer reflects your business"
+          ]
+        },
+        {
+          "title": "How does it work?",
+          "text": "You deal directly with me, from the first message to launch.",
+          "items": [
+            "Define: your needs, priorities and scope",
+            "Design: structure, content and interface",
+            "Develop: build, testing and refinements",
+            "Launch: go live and get up to speed"
+          ]
+        },
+        {
+          "title": "Easy to read on phones and on Google",
+          "text": "The website is designed to be comfortable on phones and computers alike. Titles, descriptions and page structure are prepared so that search engines understand your business. No ranking position can be guaranteed."
+        },
+        {
+          "title": "What determines the price?",
+          "text": "Every project gets its own quote. Three things matter most:",
+          "items": [
+            "The number of pages and languages",
+            "The features: contact form, online sales, client area",
+            "The text and photos already available or still to prepare"
+          ]
+        }
+      ]
+    },
+    "hosting": {
+      "metaTitle": "Website hosting, domain name and HTTPS | Ricardo Lopes",
+      "metaDescription": "Website hosting with domain name setup and secure HTTPS for businesses and independent professionals in La Ciotat, Marseille or remotely. One contact.",
+      "title": "Website hosting",
+      "lead": "Your website online, with its domain name and a secure connection, and no technical work on your side.",
+      "sections": [
+        {
+          "title": "What hosting includes",
+          "text": "Hosting is the service that makes your website available on the internet. I take care of setting it up.",
+          "items": [
+            "Putting the website online",
+            "Configuring the domain name",
+            "The secure HTTPS connection"
+          ]
+        },
+        {
+          "title": "What is the difference between hosting and a domain name?",
+          "text": "The domain name is the address of your website, such as rlopes.pt. Hosting is where the website is installed. You need both, and they are renewed separately. Always check that the domain name is registered in your name."
+        },
+        {
+          "title": "Is your website already hosted elsewhere?",
+          "text": "Moving to another host is often possible. I first review the current website, its technology and the access you have, then tell you what can be moved."
+        },
+        {
+          "title": "Hosting and maintenance",
+          "text": "Hosting keeps the website available. Maintenance keeps it moving: updates, fixes and content changes. Both services can be combined in a single quote."
+        }
+      ]
+    },
+    "maintenance": {
+      "metaTitle": "Website maintenance for small businesses | Ricardo Lopes",
+      "metaDescription": "Updates, fixes and content changes: website maintenance for businesses and independent professionals in La Ciotat, Marseille and nearby, or remotely.",
+      "title": "Website maintenance",
+      "lead": "A reliable, current website, and one person to write to when something needs to change.",
+      "sections": [
+        {
+          "title": "What maintenance covers",
+          "text": "The exact scope is agreed with you and set out in the quote.",
+          "items": [
+            "Technical updates to the website and its components",
+            "Fixes for the problems found",
+            "Changes to text, images and practical information"
+          ]
+        },
+        {
+          "title": "Why maintain a website?",
+          "text": "A website relies on software that keeps changing. Without updates, known security flaws can stay open and some features can stop working. Outdated opening hours or prices also cost you enquiries."
+        },
+        {
+          "title": "Taking over a website built by someone else",
+          "text": "This is possible depending on the technology used and the access you have. I start by reviewing the website to tell you what can be maintained, improved or rebuilt."
+        },
+        {
+          "title": "What should you prepare?",
+          "text": "For a useful first reply, include in the form:",
+          "items": [
+            "The address of the website",
+            "What is not working or needs to change",
+            "The access you have: hosting, domain name, administration"
+          ]
+        }
+      ]
+    },
+    "applications": {
+      "metaTitle": "Custom web applications for businesses | Ricardo Lopes",
+      "metaDescription": "Custom web application development to simplify business operations: stock, production and costs. Based in La Ciotat, near Marseille, and available remotely.",
+      "title": "Custom web applications",
+      "lead": "A tool that fits the way you work, for when spreadsheets are no longer enough.",
+      "sections": [
+        {
+          "title": "When an application makes sense",
+          "text": "A web application opens in the browser and can be shared by several people. It becomes useful in practical situations:",
+          "items": [
+            "An important Excel file depends on a single computer",
+            "The same information is entered several times",
+            "Stock, orders or costs are hard to follow"
+          ]
+        },
+        {
+          "title": "Hands-on experience",
+          "text": "Before building applications, I managed a textile warehouse. My first tool addressed a stock problem I dealt with every day. My 3D printing business later led to SpoolIQ."
+        },
+        {
+          "title": "Where do we start?",
+          "text": "We begin with the real work: who does what, with which information, and where time is lost. The first scope is kept small on purpose, to solve the main problem before adding features."
+        },
+        {
+          "title": "Custom application or existing software?",
+          "text": "If software on the market already meets your need, it is often the simplest choice. Custom development makes sense when the way you work does not fit a standard tool."
+        }
+      ]
+    }
+  },
+  "projectPages": {
+    "spooliq": {
+      "metaTitle": "SpoolIQ, management software for 3D printing | Ricardo Lopes",
+      "metaDescription": "The SpoolIQ project: a web application connecting production, stock, costs and sales for 3D printing businesses, created by Ricardo Lopes.",
+      "title": "SpoolIQ, running a 3D printing business",
+      "lead": "A web application that brings together production, stock, costs and sales for people who sell 3D-printed products.",
+      "sections": [
+        {
+          "title": "The problem",
+          "text": "SpoolIQ started inside my own business, Loprim3D. With more products, spools, orders and printers from different brands, it became difficult to keep production, costs, stock and sales connected."
+        },
+        {
+          "title": "The solution",
+          "text": "One tool, instead of information scattered across spreadsheets and apps.",
+          "items": [
+            "Production orders and printer scheduling",
+            "Tracking of spools, components and finished products",
+            "Cost calculation: material, machine, electricity, labour and assembly",
+            "Comparison of costs with selling prices and channel fees"
+          ]
+        },
+        {
+          "title": "A practical technical choice",
+          "text": "Production files are analysed directly in the browser. They do not need to be sent to SpoolIQ to extract the data."
+        },
+        {
+          "title": "Today",
+          "text": "SpoolIQ is online in several languages and is used every day to run Loprim3D. The difficulties met in production shape the next improvements."
+        }
+      ]
+    },
+    "loprim3d": {
+      "metaTitle": "Loprim3D, a Shopify online store | Ricardo Lopes",
+      "metaDescription": "The Loprim3D project: a Shopify online store for articulated keyrings 3D printed in La Ciotat, France, created and run by Ricardo Lopes.",
+      "title": "Loprim3D, an online store for articulated keyrings",
+      "lead": "My own store: MinoZoo keyrings printed and assembled in La Ciotat, sold online.",
+      "sections": [
+        {
+          "title": "The context",
+          "text": "Loprim3D is my 3D printing workshop. The store presents the MinoZoo collection: articulated characters and miniature settings, based on models by the designer 3DGOB and made under a commercial licence."
+        },
+        {
+          "title": "What the store had to make easy",
+          "text": "The catalogue has many characters at a low price. Choosing and adding several had to stay simple.",
+          "items": [
+            "Add a character to the cart from the homepage",
+            "Put together a set of three characters",
+            "See quantity pricing, with the discount applied automatically",
+            "Order just as easily on a phone"
+          ]
+        },
+        {
+          "title": "The work",
+          "text": "The store runs on Shopify, which handles the cart and the order. The new theme puts prices, characters and the add-to-cart button first."
+        },
+        {
+          "title": "What this project brings to yours",
+          "text": "I know online selling from both sides: creating the store, and the daily work of orders, stock and shipping."
+        }
+      ]
+    },
+    "photocelos": {
+      "metaTitle": "PhotoCelos, the heritage of Barcelos in 360° | Ricardo Lopes",
+      "metaDescription": "The PhotoCelos project: a web platform about the heritage of Barcelos in 360° panoramic photography, active for around four years and now discontinued.",
+      "title": "PhotoCelos, the heritage of Barcelos in 360°",
+      "lead": "A personal platform for exploring the cultural and architectural heritage of Barcelos, Portugal.",
+      "sections": [
+        {
+          "title": "The idea",
+          "text": "Let people explore places in Barcelos from their browser through 360° panoramic photography."
+        },
+        {
+          "title": "The project",
+          "text": "PhotoCelos brought together panoramic photography and its presentation on the web. The platform was active for around four years."
+        },
+        {
+          "title": "Ideas considered",
+          "text": "Two developments were imagined but never carried out:",
+          "items": [
+            "Extending the platform to other municipalities",
+            "Offering advertising space to local businesses"
+          ]
+        },
+        {
+          "title": "Why it ended",
+          "text": "Google Maps developed comparable features and PhotoCelos no longer stood out as much. I decided to end the project. The screenshot shown here is from the archive."
+        }
+      ]
+    }
   }
 }

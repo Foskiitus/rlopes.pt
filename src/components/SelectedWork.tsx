@@ -1,6 +1,8 @@
-import { getTranslations } from "next-intl/server";
+import { getLocale, getTranslations } from "next-intl/server";
 import { ArrowUpRight } from "lucide-react";
 import { featuredProjects } from "@/data/projects";
+import { caseStudyIds, projectPath } from "@/data/pages";
+import type { Locale } from "@/i18n/routing";
 import { ProjectImage } from "./ProjectImage";
 import { WorkGallery } from "./WorkGallery";
 import { SecondaryProjects } from "./SecondaryProjects";
@@ -8,6 +10,21 @@ import { SecondaryProjects } from "./SecondaryProjects";
 export async function SelectedWork() {
   const t = await getTranslations("work");
   const p = await getTranslations("projects");
+  const d = await getTranslations("detail");
+  const locale = (await getLocale()) as Locale;
+  function caseStudyLink(project: { id: string; name: string }) {
+    const id = caseStudyIds.find((item) => item === project.id);
+    return id ? (
+      <a
+        className="text-link project-case"
+        href={"/" + locale + projectPath(id)[locale]}
+        aria-label={d("more") + " — " + project.name}
+      >
+        {d("more")}
+        <ArrowUpRight size={18} aria-hidden="true" />
+      </a>
+    ) : null;
+  }
   return (
     <section id="work" aria-labelledby="work-title" className="work-section">
       <h2 id="work-title" className="sr-only">
@@ -51,6 +68,7 @@ export async function SelectedWork() {
                 {project.status === "archived" && (
                   <span className="archive-label">{t("archived")}</span>
                 )}
+                {caseStudyLink(project)}
                 <a
                   className="text-link project-link"
                   href={project.url || project.image}

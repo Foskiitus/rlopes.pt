@@ -283,5 +283,241 @@
     "home": "Revenir à l’accueil",
     "unexpected": "Un problème est survenu.",
     "retry": "Réessayer"
+  },
+  "detail": {
+    "home": "Accueil",
+    "breadcrumb": "Fil d’Ariane",
+    "cta": "Parler de votre projet",
+    "otherServices": "Autres services",
+    "services": "Services",
+    "projects": "Projets",
+    "otherProjects": "Autres projets",
+    "more": "Découvrir le projet",
+    "galleryMobile": "Page d’accueil de Loprim3D sur mobile, avec le panier et l’ajout direct des porte-clés.",
+    "galleryProduct": "Fiche produit du porte-clés Toucan sur Loprim3D : prix par lot, choix des personnages et ajout au panier."
+  },
+  "servicePages": {
+    "creation": {
+      "metaTitle": "Création de site internet à La Ciotat et environs | Ricardo Lopes",
+      "metaDescription": "Création de site vitrine ou de boutique en ligne pour entreprises et indépendants à La Ciotat, Cassis, Aubagne et Marseille. Demandez un devis.",
+      "title": "Création de site internet à La Ciotat",
+      "lead": "Un site vitrine ou une boutique en ligne qui explique ce que vous faites et donne envie de vous contacter.",
+      "sections": [
+        {
+          "title": "Pour quels besoins ?",
+          "text": "Je crée des sites pour les entreprises et les indépendants, que ce soit pour une première présence en ligne ou pour remplacer un site dépassé.",
+          "items": [
+            "Un site vitrine pour présenter votre activité, vos services et votre zone d’intervention",
+            "Une boutique en ligne pour présenter vos produits et les vendre",
+            "La refonte d’un site qui ne correspond plus à votre entreprise"
+          ]
+        },
+        {
+          "title": "Comment se déroule la création ?",
+          "text": "Vous échangez directement avec moi, du premier message à la mise en ligne.",
+          "items": [
+            "Cadrer : vos besoins, vos priorités et le périmètre",
+            "Concevoir : la structure, le contenu et l’interface",
+            "Développer : la construction, les tests et les ajustements",
+            "Lancer : la mise en ligne et la prise en main"
+          ]
+        },
+        {
+          "title": "Être lisible sur mobile et sur Google",
+          "text": "Le site est conçu pour être confortable sur téléphone comme sur ordinateur. Les titres, les descriptions et la structure des pages sont travaillés pour que les moteurs de recherche comprennent votre activité. Aucune position dans les résultats ne peut être garantie."
+        },
+        {
+          "title": "Qu’est-ce qui détermine le prix ?",
+          "text": "Chaque projet fait l’objet d’un devis. Trois éléments comptent surtout :",
+          "items": [
+            "Le nombre de pages et de langues",
+            "Les fonctionnalités : formulaire, vente en ligne, espace client",
+            "Les textes et les photos déjà disponibles ou à préparer"
+          ]
+        }
+      ]
+    },
+    "hosting": {
+      "metaTitle": "Hébergement de site internet à La Ciotat | Ricardo Lopes",
+      "metaDescription": "Hébergement de site internet, nom de domaine et HTTPS pris en charge pour les entreprises et indépendants de La Ciotat et ses environs. Un seul interlocuteur.",
+      "title": "Hébergement de site internet",
+      "lead": "Votre site en ligne, avec son nom de domaine et sa connexion sécurisée, sans technique à gérer de votre côté.",
+      "sections": [
+        {
+          "title": "Ce que l’hébergement comprend",
+          "text": "L’hébergement est le service qui rend votre site accessible sur internet. Je m’occupe de sa mise en place.",
+          "items": [
+            "La mise en ligne du site",
+            "La configuration du nom de domaine",
+            "La connexion sécurisée HTTPS"
+          ]
+        },
+        {
+          "title": "Quelle différence avec le nom de domaine ?",
+          "text": "Le nom de domaine est l’adresse de votre site, par exemple rlopes.pt. L’hébergement est l’endroit où le site est installé. Les deux sont nécessaires et se renouvellent séparément. Vérifiez toujours que le nom de domaine est enregistré à votre nom."
+        },
+        {
+          "title": "Votre site est déjà en ligne ailleurs ?",
+          "text": "Un changement d’hébergement est souvent possible. J’examine d’abord le site actuel, sa technologie et les accès disponibles, puis je vous indique ce qui peut être déplacé."
+        },
+        {
+          "title": "Hébergement et maintenance",
+          "text": "L’hébergement garde le site accessible. La maintenance le fait évoluer : mises à jour, corrections et modifications de contenu. Les deux services peuvent être réunis dans un même devis."
+        }
+      ]
+    },
+    "maintenance": {
+      "metaTitle": "Maintenance de site internet à La Ciotat | Ricardo Lopes",
+      "metaDescription": "Mises à jour, corrections et modifications de contenu : maintenance de site internet pour entreprises et indépendants à La Ciotat, Cassis, Aubagne et Marseille.",
+      "title": "Maintenance de site internet",
+      "lead": "Un site fiable et à jour, avec une personne à qui écrire quand quelque chose doit changer.",
+      "sections": [
+        {
+          "title": "Ce que la maintenance couvre",
+          "text": "Le contenu exact est défini avec vous et précisé dans le devis.",
+          "items": [
+            "Les mises à jour techniques du site et de ses composants",
+            "La correction des problèmes constatés",
+            "Les modifications de textes, d’images et d’informations pratiques"
+          ]
+        },
+        {
+          "title": "Pourquoi entretenir un site ?",
+          "text": "Un site repose sur des logiciels qui évoluent. Sans mises à jour, des failles de sécurité connues peuvent rester ouvertes et certaines fonctions cesser de marcher. Des horaires ou des tarifs dépassés font aussi perdre des demandes."
+        },
+        {
+          "title": "Reprendre un site créé par quelqu’un d’autre",
+          "text": "C’est possible selon la technologie utilisée et les accès dont vous disposez. Je commence par examiner le site pour vous dire ce qui peut être maintenu, amélioré ou refait."
+        },
+        {
+          "title": "Quelles informations préparer ?",
+          "text": "Pour une première réponse utile, indiquez dans le formulaire :",
+          "items": [
+            "L’adresse du site",
+            "Ce qui ne fonctionne pas ou doit changer",
+            "Les accès que vous possédez : hébergement, nom de domaine, administration"
+          ]
+        }
+      ]
+    },
+    "applications": {
+      "metaTitle": "Application web sur mesure à La Ciotat | Ricardo Lopes",
+      "metaDescription": "Développement d’applications web sur mesure pour simplifier la gestion des entreprises : stocks, production, coûts. Basé à La Ciotat, près de Marseille.",
+      "title": "Applications web sur mesure",
+      "lead": "Un outil adapté à votre façon de travailler, quand les tableurs ne suffisent plus.",
+      "sections": [
+        {
+          "title": "Quand une application devient utile",
+          "text": "Une application web s’ouvre dans le navigateur et se partage entre plusieurs personnes. Elle devient intéressante dans des situations concrètes :",
+          "items": [
+            "Un fichier Excel important dépend d’un seul ordinateur",
+            "Les mêmes informations sont saisies plusieurs fois",
+            "Le stock, les commandes ou les coûts sont difficiles à suivre"
+          ]
+        },
+        {
+          "title": "Une expérience de terrain",
+          "text": "Avant de développer des applications, je gérais un entrepôt textile. Mon premier outil répondait à un problème de stock que je vivais chaque jour. Mon activité d’impression 3D a ensuite donné naissance à SpoolIQ."
+        },
+        {
+          "title": "Comment commencer ?",
+          "text": "Nous partons du travail réel : qui fait quoi, avec quelles informations, et où le temps se perd. Le premier périmètre reste volontairement réduit pour résoudre le problème principal avant d’ajouter des fonctions."
+        },
+        {
+          "title": "Application ou logiciel existant ?",
+          "text": "Si un logiciel du marché répond déjà à votre besoin, il est souvent le choix le plus simple. Le sur-mesure se justifie quand votre fonctionnement ne rentre pas dans un outil standard."
+        }
+      ]
+    }
+  },
+  "projectPages": {
+    "spooliq": {
+      "metaTitle": "SpoolIQ, logiciel de gestion pour l’impression 3D | Ricardo Lopes",
+      "metaDescription": "Étude du projet SpoolIQ : une application web qui relie production, stocks, coûts et ventes pour les entreprises d’impression 3D, créée par Ricardo Lopes.",
+      "title": "SpoolIQ, la gestion d’une entreprise d’impression 3D",
+      "lead": "Une application web qui réunit production, stocks, coûts et ventes pour ceux qui vendent des produits imprimés en 3D.",
+      "sections": [
+        {
+          "title": "Le problème",
+          "text": "SpoolIQ est né dans ma propre activité, Loprim3D. Avec plus de produits, de bobines, de commandes et d’imprimantes de marques différentes, il devenait difficile de garder la production, les coûts, le stock et les ventes reliés."
+        },
+        {
+          "title": "La solution",
+          "text": "Un seul outil, à la place d’informations dispersées entre tableurs et applications.",
+          "items": [
+            "Commandes de production et planning des imprimantes",
+            "Suivi des bobines, des composants et des produits finis",
+            "Calcul du coût : matière, machine, électricité, main-d’œuvre et assemblage",
+            "Comparaison des coûts avec les prix et les commissions de vente"
+          ]
+        },
+        {
+          "title": "Un choix technique concret",
+          "text": "Les fichiers de production sont analysés directement dans le navigateur. Il n’est pas nécessaire de les envoyer à SpoolIQ pour en extraire les données."
+        },
+        {
+          "title": "Aujourd’hui",
+          "text": "SpoolIQ est en ligne en plusieurs langues et sert chaque jour à gérer Loprim3D. Les difficultés rencontrées en production orientent les améliorations suivantes."
+        }
+      ]
+    },
+    "loprim3d": {
+      "metaTitle": "Loprim3D, boutique en ligne Shopify | Ricardo Lopes",
+      "metaDescription": "Étude du projet Loprim3D : une boutique en ligne Shopify de porte-clés articulés imprimés en 3D à La Ciotat, créée et gérée par Ricardo Lopes.",
+      "title": "Loprim3D, une boutique en ligne de porte-clés articulés",
+      "lead": "Ma propre boutique : des porte-clés MinoZoo imprimés et assemblés à La Ciotat, vendus en ligne.",
+      "sections": [
+        {
+          "title": "Le contexte",
+          "text": "Loprim3D est mon atelier d’impression 3D. La boutique présente la collection MinoZoo : des personnages articulés et des décors miniatures, d’après les modèles du designer 3DGOB, fabriqués sous licence commerciale."
+        },
+        {
+          "title": "Ce que la boutique devait faciliter",
+          "text": "Le catalogue compte de nombreux personnages à petit prix. Choisir et en ajouter plusieurs devait rester simple.",
+          "items": [
+            "Ajouter un personnage au panier depuis la page d’accueil",
+            "Composer un lot de trois personnages",
+            "Voir le prix par lot, avec une remise appliquée automatiquement",
+            "Commander aussi facilement sur téléphone"
+          ]
+        },
+        {
+          "title": "La réalisation",
+          "text": "La boutique fonctionne avec Shopify, qui prend en charge le panier et la commande. Le nouveau thème met les prix, les personnages et l’ajout au panier au premier plan."
+        },
+        {
+          "title": "Ce que ce projet apporte à vos projets",
+          "text": "Je connais la vente en ligne des deux côtés : la création de la boutique, mais aussi le quotidien des commandes, du stock et des expéditions."
+        }
+      ]
+    },
+    "photocelos": {
+      "metaTitle": "PhotoCelos, le patrimoine de Barcelos à 360° | Ricardo Lopes",
+      "metaDescription": "Étude du projet PhotoCelos : une plateforme web sur le patrimoine de Barcelos en photos panoramiques à 360°, active environ quatre ans, aujourd’hui arrêtée.",
+      "title": "PhotoCelos, le patrimoine de Barcelos à 360°",
+      "lead": "Une plateforme personnelle pour découvrir le patrimoine culturel et architectural de Barcelos, au Portugal.",
+      "sections": [
+        {
+          "title": "L’idée",
+          "text": "Permettre de parcourir les lieux de Barcelos depuis un navigateur, grâce à des photographies panoramiques à 360°."
+        },
+        {
+          "title": "Le projet",
+          "text": "PhotoCelos réunissait la photographie panoramique et sa présentation sur le web. La plateforme est restée active environ quatre ans."
+        },
+        {
+          "title": "Les pistes envisagées",
+          "text": "Deux évolutions ont été imaginées, sans être réalisées :",
+          "items": [
+            "Étendre la plateforme à d’autres communes",
+            "Proposer des espaces publicitaires aux commerces locaux"
+          ]
+        },
+        {
+          "title": "Pourquoi le projet s’est arrêté",
+          "text": "Google Maps a développé des fonctions comparables et PhotoCelos se distinguait moins. J’ai choisi d’arrêter le projet. La capture présentée ici est une archive."
+        }
+      ]
+    }
   }
 }

@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import { ChevronDown } from "lucide-react";
 import { usePathname } from "next/navigation";
+import { translatePathname } from "@/data/pages";
 import type { Locale } from "@/i18n/routing";
 const languages = { fr: "Français", pt: "Português", en: "English" };
 export function LocaleSwitcher({
@@ -78,7 +79,7 @@ export function LocaleSwitcher({
         {(["fr", "pt", "en"] as const).map((lang) => (
           <a
             key={lang}
-            href={pathname.replace(/^\/(fr|pt|en)/, "/" + lang)}
+            href={translatePathname(pathname, lang)}
             hrefLang={lang === "pt" ? "pt-PT" : lang}
             lang={lang}
             onClick={(e) => choose(e, lang)}

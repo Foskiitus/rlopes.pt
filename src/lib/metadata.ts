@@ -1,13 +1,16 @@
 import type { Metadata } from "next";
 import type { Locale } from "@/i18n/routing";
+import type { LocalizedPath } from "@/data/pages";
 import { site, isPreview } from "@/data/site";
 export function pageMetadata(
   locale: Locale,
   title: string,
   description: string,
-  path = "",
+  path: string | LocalizedPath = "",
 ): Metadata {
-  const url = site.url + "/" + locale + path;
+  const localized = (item: Locale) =>
+    site.url + "/" + item + (typeof path === "string" ? path : path[item]);
+  const url = localized(locale);
   return {
     title,
     description,
@@ -15,10 +18,10 @@ export function pageMetadata(
     alternates: {
       canonical: url,
       languages: {
-        fr: site.url + "/fr" + path,
-        "pt-PT": site.url + "/pt" + path,
-        en: site.url + "/en" + path,
-        "x-default": site.url + "/fr" + path,
+        fr: localized("fr"),
+        "pt-PT": localized("pt"),
+        en: localized("en"),
+        "x-default": localized("fr"),
       },
     },
     openGraph: {
