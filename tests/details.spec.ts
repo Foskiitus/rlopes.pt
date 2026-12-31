@@ -106,6 +106,27 @@ test("homepages and detail pages link to every detail page without dead ends", a
         expect((await request.get(href)).status(), href).toBe(200);
   }
 });
+test("Loprim3D before and after comparison works by keyboard and pointer", async ({
+  page,
+}) => {
+  await page.goto("/pt" + projectPath("loprim3d").pt);
+  const slider = page.getByRole("slider", {
+    name: copy.pt.detail.compare.control,
+  });
+  const clip = () =>
+    page
+      .locator(".compare-before")
+      .evaluate((el) => getComputedStyle(el).clipPath);
+  await expect(slider).toHaveValue("50");
+  await slider.press("Home");
+  await expect(slider).toHaveValue("0");
+  expect(await clip()).toContain("100%");
+  await slider.press("End");
+  await expect(slider).toHaveValue("100");
+  const box = (await slider.boundingBox())!;
+  await slider.click({ position: { x: box.width / 4, y: box.height / 2 } });
+  expect(Number(await slider.inputValue())).toBeLessThan(35);
+});
 test("language switcher keeps the same service with its translated address", async ({
   page,
 }) => {

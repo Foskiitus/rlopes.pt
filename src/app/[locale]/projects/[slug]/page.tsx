@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
 import { routing } from "@/i18n/routing";
 import { DetailPage, type DetailCopy } from "@/components/DetailPage";
+import { BeforeAfter } from "@/components/BeforeAfter";
 import { ProjectImage } from "@/components/ProjectImage";
 import {
   caseStudyIds,
@@ -49,6 +50,17 @@ export default async function ProjectPage({ params }: Props) {
   );
   const path = projectPath(id)[locale];
   const url = site.url + "/" + locale + path;
+  const mainSizes = "(min-width: 1100px) 1000px, 100vw";
+  const mainImage = (
+    <ProjectImage
+      priority
+      src={project.image}
+      alt={t("projects." + id + ".alt")}
+      width={project.width}
+      height={project.height}
+      sizes={mainSizes}
+    />
+  );
   return (
     <DetailPage
       locale={locale}
@@ -83,14 +95,29 @@ export default async function ProjectPage({ params }: Props) {
       }
       media={
         <div className={"detail-media media-" + id}>
-          <ProjectImage
-            priority
-            src={project.image}
-            alt={t("projects." + id + ".alt")}
-            width={project.width}
-            height={project.height}
-            sizes="(min-width: 1100px) 1000px, 100vw"
-          />
+          {project.before ? (
+            <BeforeAfter
+              before={
+                <ProjectImage
+                  eager
+                  src={project.before.src}
+                  alt={t(project.before.alt)}
+                  width={project.before.width}
+                  height={project.before.height}
+                  sizes={mainSizes}
+                />
+              }
+              after={mainImage}
+              labels={{
+                before: t("detail.compare.before"),
+                after: t("detail.compare.after"),
+                control: t("detail.compare.control"),
+                caption: t("detail.compare.caption"),
+              }}
+            />
+          ) : (
+            mainImage
+          )}
           {project.gallery?.map((image) => (
             <ProjectImage
               key={image.src}

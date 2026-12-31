@@ -2330,6 +2330,114 @@ svg {
   border: 1px solid var(--line);
   border-radius: var(--radius);
 }
+.compare {
+  margin: 0;
+}
+.compare figcaption {
+  margin-top: 10px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.compare-frame {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+.compare-frame:has(:focus-visible) {
+  outline: 2px solid var(--ink);
+  outline-offset: 5px;
+}
+.compare-frame img {
+  display: block;
+  border: 0;
+  border-radius: 0;
+}
+.compare-after {
+  position: relative;
+}
+.compare-before {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(0 calc(100% - var(--position)) 0 0);
+}
+.compare-label {
+  position: absolute;
+  bottom: 12px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: 14px;
+  font-weight: 600;
+}
+.compare-before .compare-label {
+  left: 12px;
+}
+.compare-after .compare-label {
+  right: 12px;
+}
+.compare-frame input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  appearance: none;
+  cursor: ew-resize;
+  touch-action: pan-y;
+}
+.compare-frame input::-webkit-slider-runnable-track {
+  height: 100%;
+}
+.compare-frame input::-webkit-slider-thumb {
+  appearance: none;
+  width: 44px;
+  height: 100%;
+}
+.compare-frame input::-moz-range-thumb {
+  width: 44px;
+  height: 100%;
+  border: 0;
+}
+.compare-handle {
+  position: absolute;
+  inset-block: 0;
+  left: var(--position);
+  width: 2px;
+  translate: -50%;
+  background: var(--accent);
+  pointer-events: none;
+}
+.compare-handle > span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--ink);
+}
+@media (scripting: none) {
+  .compare-before {
+    position: relative;
+    clip-path: none;
+  }
+  .compare-frame input,
+  .compare-handle,
+  .compare figcaption {
+    display: none;
+  }
+  .compare-frame {
+    display: flex;
+    flex-direction: column-reverse;
+  }
+}
 .media-spooliq img {
   aspect-ratio: 1.6;
   object-fit: cover;

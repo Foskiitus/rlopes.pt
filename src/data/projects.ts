@@ -27,6 +27,8 @@ export type Project = {
   image: string;
   width: number;
   height: number;
+  // Previous design, compared with image on the case study; same aspect ratio, alt is a message key.
+  before?: { src: string; alt: string; width: number; height: number };
   // Extra case-study images; alt is a message key.
   gallery?: { src: string; alt: string; width: number; height: number }[];
   url?: string;
@@ -59,6 +61,12 @@ export const projects: Project[] = [
     image: "/projects/loprim3d.webp",
     width: 2880,
     height: 1800,
+    before: {
+      src: "/projects/loprim3d-antes.webp",
+      alt: "detail.compare.beforeAlt",
+      width: 1440,
+      height: 900,
+    },
     gallery: [
       {
         src: "/projects/loprim3d-produto.webp",

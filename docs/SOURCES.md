@@ -32,6 +32,7 @@ Other original portfolio assets are preserved in `public/portfolio` without unsu
 
 - `public/projects/spooliq-dashboard.webp`: downloaded from [SpoolIQ's public dashboard image](https://spooliq.io/images/landing/dashboard-overview.webp), resized/encoded locally to 1600 × 1600 WebP. UI figures are part of the authentic public product image, not portfolio performance claims.
 - `public/projects/loprim3d.webp`: owner-supplied 2880 × 1800 capture of the public homepage with its new theme, received 31 December 2026. WebP. No fabricated content or redrawn interface.
+- `public/projects/loprim3d-antes.webp`: the previous theme, shown as "before" on the case study. Genuine 1440 × 900 Chrome capture of the public homepage, recovered unchanged from Git history (commit 792f529), where it was `loprim3d.webp` until December 2026.
 - `public/projects/loprim3d-{produto,mobile}.webp`: owner-supplied captures of a product page (2880 × 1800) and the mobile homepage (1170 × 2532), received 31 December 2026.
 - Case-study copy: public SpoolIQ and Loprim3D sites read on 31 December 2026, plus the PhotoCelos history in `src/data/projects.ts`. No results or metrics are claimed.
 - `public/portfolio/**`: original repository images and SVGs, retained without creative alteration.
