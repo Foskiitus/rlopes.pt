@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Programador web em La Ciotat — Ricardo Lopes",
-    "description": "Websites e aplicações web para empresas e profissionais independentes de La Ciotat e arredores. Conheça os projetos de Ricardo Lopes."
+    "title": "Criação de websites em La Ciotat | Ricardo Lopes",
+    "description": "Criação, alojamento e manutenção de websites para empresas e profissionais independentes em La Ciotat, Marselha e arredores. Um único interlocutor."
   },
   "nav": {
     "label": "Navegação principal",
@@ -18,7 +18,7 @@
   "hero": {
     "line1": "Websites.",
     "line2": "À sua medida.",
-    "description": "Websites e aplicações para fazer o seu negócio avançar.",
+    "description": "Criação, alojamento e manutenção de websites para o seu negócio.",
     "cta": "Vamos conversar",
     "secondary": "Ver projetos",
     "role": "Programador web independente",
@@ -95,20 +95,24 @@
     "recovered": "Aplicação de arquivo"
   },
   "services": {
-    "title": "O seu negócio. As suas ferramentas.",
-    "intro": "Um único interlocutor, da sua ideia à publicação.",
+    "title": "O seu website, da criação à manutenção.",
+    "intro": "Um único interlocutor, antes e depois da publicação.",
     "items": [
       {
-        "title": "Websites",
-        "text": "Apresentar o seu negócio, transmitir confiança e facilitar o contacto."
+        "title": "Criação de websites",
+        "text": "Website de apresentação ou loja online, pensado para mostrar o seu negócio e facilitar o contacto."
+      },
+      {
+        "title": "Alojamento",
+        "text": "Publicação, domínio e ligação segura HTTPS, sem que tenha de tratar da parte técnica."
+      },
+      {
+        "title": "Manutenção",
+        "text": "Atualizações, correções e alterações de conteúdo para manter o website fiável e atual."
       },
       {
         "title": "Aplicações à medida",
-        "text": "Simplificar a gestão com uma ferramenta adaptada ao seu dia a dia."
-      },
-      {
-        "title": "Lojas online",
-        "text": "Apresentar os seus produtos e vendê-los online."
+        "text": "Uma ferramenta web adaptada ao seu dia a dia para simplificar a gestão."
       }
     ],
     "cta": "Vamos falar do que precisa"
@@ -142,6 +146,35 @@
     "body": "Antes de desenvolver aplicações, geria um armazém têxtil. Comecei por criar uma ferramenta para o nosso stock. Hoje, desenvolvo para empresas e para o meu negócio Loprim3D, que deu origem ao SpoolIQ.",
     "portrait": "Ilustração de Ricardo Lopes, preservada do portfólio original"
   },
+  "faq": {
+    "title": "Perguntas frequentes",
+    "items": [
+      {
+        "question": "O que inclui a criação de um website?",
+        "answer": "O trabalho começa pelas suas necessidades e prioridades. Seguem-se a estrutura, a interface, o desenvolvimento, os testes e a publicação. Fala diretamente com Ricardo Lopes em cada etapa."
+      },
+      {
+        "question": "Pode tratar do alojamento do meu website?",
+        "answer": "Sim. O alojamento pode ser incluído com a criação do website: publicação, configuração do domínio e ligação segura HTTPS."
+      },
+      {
+        "question": "Em que consiste a manutenção de um website?",
+        "answer": "A manutenção reúne atualizações técnicas, correção de problemas e alterações de conteúdo. O âmbito é definido no orçamento, de acordo com o website e as suas necessidades."
+      },
+      {
+        "question": "Pode melhorar ou refazer um website existente?",
+        "answer": "Sim, numa renovação ou melhoria. O primeiro passo é analisar o website atual, a tecnologia e os acessos para perceber o que pode ser mantido."
+      },
+      {
+        "question": "Quanto custa um website?",
+        "answer": "O preço depende do número de páginas, das funcionalidades e dos conteúdos a preparar. Descreva o seu projeto no formulário para pedir um orçamento adequado."
+      },
+      {
+        "question": "Em que zonas trabalha?",
+        "answer": "Ricardo Lopes está em La Ciotat, em França, e trabalha com empresas e profissionais independentes da região, incluindo Cassis, Saint-Cyr-sur-Mer, Aubagne e Marselha. Também é possível trabalhar à distância, em português, francês ou inglês."
+      }
+    ]
+  },
   "contact": {
     "title": "O próximo projeto\npode ser o seu.",
     "intro": "Um website, uma aplicação, uma ideia. Diga-me o que precisa.",
@@ -156,6 +189,7 @@
       "application": "Uma aplicação web",
       "shop": "Uma loja online",
       "redesign": "Uma renovação ou melhoria",
+      "maintenance": "Alojamento ou manutenção de um website",
       "other": "Um projeto a definir"
     },
     "submit": "Enviar pedido",

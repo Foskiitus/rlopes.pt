@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Web developer in La Ciotat — Ricardo Lopes",
-    "description": "Websites and web applications for local businesses and independent professionals in La Ciotat and surrounding areas. Explore Ricardo Lopes’s work."
+    "title": "Website design in La Ciotat, France | Ricardo Lopes",
+    "description": "Website design, hosting and maintenance for businesses and independent professionals in La Ciotat, Marseille and nearby. One person to work with throughout."
   },
   "nav": {
     "label": "Main navigation",
@@ -18,7 +18,7 @@
   "hero": {
     "line1": "Websites.",
     "line2": "Built for you.",
-    "description": "Websites and web applications built around your business.",
+    "description": "Website design, hosting and maintenance for your business.",
     "cta": "Let’s talk",
     "secondary": "See my work",
     "role": "Independent web developer",
@@ -95,20 +95,24 @@
     "recovered": "Archived application"
   },
   "services": {
-    "title": "Your business. Your tools.",
-    "intro": "One person to work with, from your first idea to launch.",
+    "title": "Your website, from design to maintenance.",
+    "intro": "One person to work with, before and after launch.",
     "items": [
       {
-        "title": "Websites",
-        "text": "Present your business, build trust and make it easy to get in touch."
+        "title": "Website design and development",
+        "text": "A business website or online store that presents your work and makes it easy to get in touch."
+      },
+      {
+        "title": "Hosting",
+        "text": "Launch, domain name and secure HTTPS connection, with no technical work on your side."
+      },
+      {
+        "title": "Maintenance",
+        "text": "Updates, fixes and content changes to keep your website reliable and current."
       },
       {
         "title": "Custom applications",
-        "text": "Simplify your operations with a tool that fits your working day."
-      },
-      {
-        "title": "E-commerce",
-        "text": "Showcase your products and sell them online."
+        "text": "A web tool that fits your working day and simplifies your operations."
       }
     ],
     "cta": "Let’s discuss what you need"
@@ -142,6 +146,35 @@
     "body": "Before building applications, I managed a textile warehouse. I started by creating a tool for our stock. Today, I develop for businesses and for my own venture Loprim3D, which led to SpoolIQ.",
     "portrait": "Illustration of Ricardo Lopes, preserved from the original portfolio"
   },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "question": "What does creating a website include?",
+        "answer": "The work starts with your needs and priorities, followed by structure, interface, development, testing and launch. You deal directly with Ricardo Lopes at every step."
+      },
+      {
+        "question": "Can you host my website?",
+        "answer": "Yes. Hosting can be included with the creation of your website: launch, domain name setup and a secure HTTPS connection."
+      },
+      {
+        "question": "What does website maintenance cover?",
+        "answer": "Maintenance covers technical updates, fixes and content changes. The exact scope is set out in the quote, based on your website and your needs."
+      },
+      {
+        "question": "Can you improve or rebuild an existing website?",
+        "answer": "Yes, as a redesign or an improvement. The first step is to review the current website, its technology and its access details to see what can be kept."
+      },
+      {
+        "question": "How much does a website cost?",
+        "answer": "The price depends on the number of pages, the features and the content to prepare. Describe your project in the form to request a quote."
+      },
+      {
+        "question": "Which areas do you cover?",
+        "answer": "Ricardo Lopes is based in La Ciotat, France, and works with businesses and independent professionals nearby, including Cassis, Saint-Cyr-sur-Mer, Aubagne and Marseille. Remote work is also possible, in English, French or Portuguese."
+      }
+    ]
+  },
   "contact": {
     "title": "Your project\ncomes next.",
     "intro": "A website, an application, an idea. Tell me what you need.",
@@ -156,6 +189,7 @@
       "application": "A web application",
       "shop": "An online store",
       "redesign": "A redesign or improvement",
+      "maintenance": "Website hosting or maintenance",
       "other": "A project to explore"
     },
     "submit": "Send your enquiry",

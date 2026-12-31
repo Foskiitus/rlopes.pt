@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Développeur web à La Ciotat — Ricardo Lopes",
-    "description": "Création de sites internet et d’applications web pour les entreprises et indépendants de La Ciotat et ses environs. Découvrez les projets de Ricardo Lopes."
+    "title": "Création de site internet à La Ciotat | Ricardo Lopes",
+    "description": "Création, hébergement et maintenance de sites internet pour entreprises et indépendants à La Ciotat, Cassis, Aubagne et Marseille. Un seul interlocuteur."
   },
   "nav": {
     "label": "Navigation principale",
@@ -16,9 +16,9 @@
     "skip": "Aller au contenu"
   },
   "hero": {
-    "line1": "Du web.",
+    "line1": "Sites web.",
     "line2": "Sur mesure.",
-    "description": "Des sites web et des applications pour votre activité.",
+    "description": "Création, hébergement et maintenance de sites internet pour votre activité.",
     "cta": "Parlons projet",
     "secondary": "Voir les projets",
     "role": "Développeur web indépendant",
@@ -95,20 +95,24 @@
     "recovered": "Application en archive"
   },
   "services": {
-    "title": "Votre activité. Vos outils.",
-    "intro": "Un seul interlocuteur, de votre idée à la mise en ligne.",
+    "title": "Votre site, de la création à la maintenance.",
+    "intro": "Un seul interlocuteur, avant et après la mise en ligne.",
     "items": [
       {
-        "title": "Sites web",
-        "text": "Présenter votre activité, donner confiance et faciliter le contact."
+        "title": "Création de sites internet",
+        "text": "Site vitrine ou boutique en ligne, conçu pour présenter votre activité et faciliter le contact."
+      },
+      {
+        "title": "Hébergement",
+        "text": "La mise en ligne, le nom de domaine et la connexion sécurisée HTTPS, sans technique à gérer de votre côté."
+      },
+      {
+        "title": "Maintenance",
+        "text": "Mises à jour, corrections et modifications de contenu pour garder un site fiable et actuel."
       },
       {
         "title": "Applications sur mesure",
-        "text": "Simplifier votre gestion avec un outil adapté à votre quotidien."
-      },
-      {
-        "title": "E-commerce",
-        "text": "Présenter vos produits et les vendre en ligne."
+        "text": "Un outil web adapté à votre quotidien pour simplifier votre gestion."
       }
     ],
     "cta": "Parlons de vos besoins"
@@ -142,6 +146,35 @@
     "body": "Avant de développer des applications, je gérais un entrepôt textile. J’ai commencé par créer un outil pour nos stocks. Aujourd’hui, je développe pour les entreprises et pour mon activité Loprim3D, à l’origine de SpoolIQ.",
     "portrait": "Illustration de Ricardo Lopes, issue du portfolio original"
   },
+  "faq": {
+    "title": "Questions fréquentes",
+    "items": [
+      {
+        "question": "Que comprend la création d’un site internet ?",
+        "answer": "Le travail commence par vos besoins et vos priorités. Viennent ensuite la structure, l’interface, le développement, les tests et la mise en ligne. Vous échangez directement avec Ricardo Lopes à chaque étape."
+      },
+      {
+        "question": "Pouvez-vous héberger mon site internet ?",
+        "answer": "Oui. L’hébergement peut être pris en charge avec la création du site : mise en ligne, configuration du nom de domaine et connexion sécurisée HTTPS."
+      },
+      {
+        "question": "En quoi consiste la maintenance d’un site ?",
+        "answer": "La maintenance regroupe les mises à jour techniques, la correction des problèmes et les modifications de contenu. Son périmètre est précisé dans le devis, selon votre site et vos besoins."
+      },
+      {
+        "question": "Pouvez-vous reprendre ou refaire un site existant ?",
+        "answer": "Oui, pour une refonte ou une amélioration. La première étape consiste à examiner le site actuel, sa technologie et ses accès afin de déterminer ce qui peut être conservé."
+      },
+      {
+        "question": "Combien coûte un site internet ?",
+        "answer": "Le prix dépend du nombre de pages, des fonctionnalités et des contenus à préparer. Décrivez votre projet dans le formulaire pour demander un devis adapté."
+      },
+      {
+        "question": "Dans quelles villes travaillez-vous ?",
+        "answer": "Ricardo Lopes est basé à La Ciotat et travaille avec des entreprises et indépendants des environs, notamment à Cassis, Saint-Cyr-sur-Mer, Aubagne et Marseille. Les échanges peuvent aussi se faire à distance, en français, portugais ou anglais."
+      }
+    ]
+  },
   "contact": {
     "title": "La suite,\nc’est votre projet.",
     "intro": "Un site, une application, une idée. Dites-moi ce dont vous avez besoin.",
@@ -156,6 +189,7 @@
       "application": "Une application web",
       "shop": "Une boutique en ligne",
       "redesign": "Une refonte ou une amélioration",
+      "maintenance": "L’hébergement ou la maintenance d’un site",
       "other": "Un projet à préciser"
     },
     "submit": "Envoyer votre demande",

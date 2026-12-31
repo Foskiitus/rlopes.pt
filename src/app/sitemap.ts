@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
           fr: site.url + "/fr" + path,
           "pt-PT": site.url + "/pt" + path,
           en: site.url + "/en" + path,
+          "x-default": site.url + "/fr" + path,
         },
       },
       changeFrequency: "monthly" as const,

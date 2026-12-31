@@ -533,7 +533,31 @@ for (const locale of ["fr", "pt", "en"]) {
         expect(
           graph.filter((node: { address?: unknown }) => node.address),
         ).toHaveLength(1);
+        const services = graph.filter(
+          (node: { "@type": string }) => node["@type"] === "Service",
+        );
+        expect(services.map((node: { name: string }) => node.name)).toEqual(
+          copy[locale].services.items.map(
+            (item: { title: string }) => item.title,
+          ),
+        );
+        for (const service of services)
+          expect(service.provider["@id"]).toBe(person["@id"]);
       }
+      const faq = page.locator("#faq details");
+      await expect(faq).toHaveCount(copy[locale].faq.items.length);
+      await faq.first().locator("summary").focus();
+      await page.keyboard.press("Enter");
+      await expect(faq.first().locator("p")).toBeVisible();
+      await expect(faq.first().locator("p")).toHaveText(
+        copy[locale].faq.items[0].answer,
+      );
+      for (const type of await page
+        .locator("#project-type option:not([disabled])")
+        .evaluateAll((els) => els.map((el) => (el as HTMLOptionElement).value)))
+        expect(readFileSync("public/__forms.html", "utf8")).toContain(
+          "<option>" + type + "</option>",
+        );
     },
   );
 }
@@ -566,7 +590,7 @@ for (const width of [360, 375, 390, 430]) {
           ),
         ).toBeGreaterThanOrEqual(16);
       }
-      await expect(page.locator(".capability-list li")).toHaveCount(3);
+      await expect(page.locator(".capability-list li")).toHaveCount(4);
       await expect(page.locator(".process, #approach")).toHaveCount(0);
       const bio = (await page.locator(".about-copy").boundingBox())!;
       expect(bio.width).toBeGreaterThanOrEqual(width - 48);
